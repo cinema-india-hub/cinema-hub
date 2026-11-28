@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "geo": "US",
+    "title": "san jose vs houston dynamo",
+    "traffic": 500,
+    "pubDate": "Sat, 28 Nov 2026 10:50:00 -0800",
+    "news": [
+      {
+        "title": "Watch San Jose Earthquakes vs. Houston Dynamo today, save more than 50% with this streaming deal",
+        "url": "https://www.oregonlive.com/tv/2026/11/watch-san-jose-earthquakes-vs-houston-dynamo-today-save-more-that-50-with-this-streaming-deal.html",
+        "source": "OregonLive.com"
+      },
+      {
+        "title": "Eduard Löwen powers San Jose to first playoff win in 14 years",
+        "url": "https://www.mlssoccer.com/news/eduard-lowen-powers-san-jose-to-first-playoff-win-in-14-years",
+        "source": "MLSsoccer.com"
+      },
+      {
+        "title": "Earthquakes look to sweep Dynamo in Game 2",
+        "url": "https://www.cbssports.com/soccer/news/earthquakes-look-to-sweep-dynamo-in-game-2/",
+        "source": "CBS Sports"
+      }
+    ]
+  }
+]
