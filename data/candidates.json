@@ -1,24 +1,47 @@
 [
   {
     "geo": "US",
-    "title": "san jose vs houston dynamo",
-    "traffic": 500,
-    "pubDate": "Sat, 28 Nov 2026 10:50:00 -0800",
+    "title": "george macintyre",
+    "traffic": 1000,
+    "pubDate": "Sat, 28 Nov 2026 17:30:00 -0800",
     "news": [
       {
-        "title": "Watch San Jose Earthquakes vs. Houston Dynamo today, save more than 50% with this streaming deal",
-        "url": "https://www.oregonlive.com/tv/2026/11/watch-san-jose-earthquakes-vs-houston-dynamo-today-save-more-that-50-with-this-streaming-deal.html",
-        "source": "OregonLive.com"
+        "title": "Tennessee football quarterbacks warm up ahead of Vanderbilt game",
+        "url": "https://www.usatoday.com/videos/sports/college/university-of-tennessee/football/2026/11/28/tennessee-football-quarterbacks-george-macintyre-faizon-brandon-warm-up-vanderbilt/92999709007/",
+        "source": "USA Today"
       },
       {
-        "title": "Eduard Löwen powers San Jose to first playoff win in 14 years",
-        "url": "https://www.mlssoccer.com/news/eduard-lowen-powers-san-jose-to-first-playoff-win-in-14-years",
-        "source": "MLSsoccer.com"
+        "title": "New report confirms suspicion about Tennessee's plan against Vanderbilt in regular season finale",
+        "url": "https://atozsports.com/nashville/volunteers/new-report-vols-suspicion-about-tennessee-plan-against-vanderbilt-regular-season-finale/",
+        "source": "A to Z Sports"
       },
       {
-        "title": "Earthquakes look to sweep Dynamo in Game 2",
-        "url": "https://www.cbssports.com/soccer/news/earthquakes-look-to-sweep-dynamo-in-game-2/",
-        "source": "CBS Sports"
+        "title": "Tennessee set to start George MacIntyre at QB vs. Vanderbilt, Faizon Brandon also expected to play",
+        "url": "https://www.on3.com/news/tennessee-set-start-george-macintyre-qb-vs-vanderbilt-faizon-brandon-also-expected-play/",
+        "source": "On3"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "whitney leavitt",
+    "traffic": 500,
+    "pubDate": "Sat, 28 Nov 2026 17:30:00 -0800",
+    "news": [
+      {
+        "title": "Whitney Leavitt Wants Husband Conner to ‘Feel Comfortable’ with Her Romantic Roles (Exclusive)",
+        "url": "https://people.com/whitney-leavitt-wants-husband-conner-to-feel-comfortable-with-her-romantic-roles-exclusive-12283540",
+        "source": "People.com"
+      },
+      {
+        "title": "Ventura County takes a starring role in new Netflix festive movie",
+        "url": "https://www.kclu.org/local-news/2026-11-24/ventura-county-takes-a-starring-role-in-new-netflix-festive-movie",
+        "source": "KCLU"
+      },
+      {
+        "title": "All for Christmas Brings Whitney Leavitt and Jesse Kove Together",
+        "url": "https://cwibc.co.id/en/all-christmas-leavitt-kove",
+        "source": "cwibc.co.id"
       }
     ]
   }
