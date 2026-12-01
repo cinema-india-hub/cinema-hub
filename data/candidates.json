@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "geo": "US",
+    "title": "universal studios hollywood",
+    "traffic": 500,
+    "pubDate": "Mon, 30 Nov 2026 20:50:00 -0800",
+    "news": [
+      {
+        "title": "Universal Studios Hollywood to close Tuesday due to ‘extreme weather’",
+        "url": "https://ktla.com/news/local-news/universal-studios-hollywood-to-close-tuesday-due-to-extreme-weather/",
+        "source": "KTLA"
+      },
+      {
+        "title": "NBCUniversal Shutting Down Universal Studios Hollywood Tuesday as Storm Threatens L.A.",
+        "url": "https://www.hollywoodreporter.com/business/business-news/nbcuniversal-closing-universal-studios-hollywood-la-storm-1236765476/",
+        "source": "The Hollywood Reporter"
+      },
+      {
+        "title": "Universal Studios, Six Flags and LA Zoo to close Tuesday due to storm",
+        "url": "https://www.nbclosangeles.com/weather-news/closures-southern-california-rain/3976732/",
+        "source": "NBC Los Angeles"
+      }
+    ]
+  }
+]
