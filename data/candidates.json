@@ -1,9 +1,9 @@
 [
   {
     "geo": "US",
-    "title": "avengers doomsday cast",
-    "traffic": 500,
-    "pubDate": "Thu, 3 Dec 2026 19:20:00 -0800",
+    "title": "robert downey jr",
+    "traffic": 1000,
+    "pubDate": "Fri, 4 Dec 2026 05:10:00 -0800",
     "news": [
       {
         "title": "‘Avengers: Doomsday’: Robert Downey Jr. and Cast Amp Up Crowd With New Footage at Brazil Event",
@@ -11,14 +11,37 @@
         "source": "The Hollywood Reporter"
       },
       {
-        "title": "AVENGERS: DOOMSDAY Global Takeover Kicks Off at CCXP in Brazil",
-        "url": "https://www.broadwayworld.com/bwwtv/article/AVENGERS-DOOMSDAY-Global-Takeover-Kicks-Off-at-CCXP-in-Brazil-20261203",
-        "source": "BroadwayWorld"
+        "title": "Avengers: Doomsday’s CCXP Trailer Implies Loki’s Dark Fate, Shows Cyclops Destroying Sentinels",
+        "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/avengers-doomsday-ccxp-trailer-implies-052647554.html",
+        "source": "Yahoo"
       },
       {
-        "title": "‘Avengers: Doomsday’ Global Tour Footage Reportedly Shows Nightcrawler Beating Up Mister Fantastic",
-        "url": "https://www.imdb.com/news/ni66138606/?ref_=int_nwr_4",
-        "source": "IMDb"
+        "title": "Avengers: Doomsday CCXP reports turn Avengers Tower into a trust exercise",
+        "url": "https://digg.com/entertainment/vwu8oqwm",
+        "source": "Digg"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "wake forest football playoff season",
+    "traffic": 200,
+    "pubDate": "Fri, 4 Dec 2026 05:40:00 -0800",
+    "news": [
+      {
+        "title": "The smallest school in major college football is on the verge of the biggest season in its history",
+        "url": "https://www.cnn.com/2026/12/04/sport/wake-forest-acc-championship",
+        "source": "CNN"
+      },
+      {
+        "title": "Game Day Kickoff: Wake Forest is a true Cinderella",
+        "url": "https://www.espn.com/college-football/story/_/page/gamedaykickoff120326/championship-week-top-games-preview-2026",
+        "source": "ESPN"
+      },
+      {
+        "title": "Wake Forest Demon Deacons head to ACC Championship Game",
+        "url": "https://myfox8.com/sports/football/college-football/wake-forest-heads-to-acc-championship-game/",
+        "source": "FOX8 WGHP"
       }
     ]
   }
