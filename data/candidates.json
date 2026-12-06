@@ -1,32 +1,9 @@
 [
   {
-    "geo": "US",
-    "title": "athletic vs real madrid",
-    "traffic": 20000,
-    "pubDate": "Sun, 6 Dec 2026 06:20:00 -0800",
-    "news": [
-      {
-        "title": "Real Madrid: posible alineación vs Athletic",
-        "url": "https://espndeportes.espn.com/futbol/nota/_/id/17606356/real-madrid-alineacion-vs-athletic",
-        "source": "ESPN Deportes"
-      },
-      {
-        "title": "Bellingham vuelve a ser el centro de todo",
-        "url": "https://as.com/futbol/bellingham-vuelve-a-ser-el-centro-de-todo-f202612-n/",
-        "source": "Diario AS"
-      },
-      {
-        "title": "¿A qué hora es el partido Athletic Club vs Real Madrid y cómo verlo en TV y streaming online?",
-        "url": "https://www.si.com/es-us/a-que-hora-es-el-partido-athletic-club-vs-real-madrid-y-como-verlo-en-tv-y-streaming-online",
-        "source": "Sports Illustrated"
-      }
-    ]
-  },
-  {
     "geo": "IN",
-    "title": "dc vs dv",
-    "traffic": 500,
-    "pubDate": "Sun, 6 Dec 2026 06:30:00 -0800",
+    "title": "dubai capitals vs desert vipers",
+    "traffic": 2000,
+    "pubDate": "Sun, 6 Dec 2026 13:50:00 -0800",
     "news": [
       {
         "title": "Full Scorecard of Dubai Capitals vs Desert Vipers, International League T20 2026, 6th Match - Score Report",
@@ -42,6 +19,29 @@
         "title": "ILT20: Dubai Capitals beat Desert Vipers by 45 runs, register first win of season 5",
         "url": "https://timesofindia.indiatimes.com/sports/cricket/news/ilt20-dubai-capitals-beat-desert-vipers-by-45-runs-register-first-win-of-season-5/articleshow/136176112.cms",
         "source": "The Times of India"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "the chosen season 6",
+    "traffic": 200,
+    "pubDate": "Sun, 6 Dec 2026 13:50:00 -0800",
+    "news": [
+      {
+        "title": "Will There Be a ‘The Chosen’ Season 7? What We Know About the Biblical Series’ Future",
+        "url": "https://people.com/will-there-be-a-the-chosen-season-7-12278287",
+        "source": "People.com"
+      },
+      {
+        "title": "What To Watch Sunday: Tracker And Marshals Fall Finales, The Chosen Season 6 Finale, And More",
+        "url": "https://www.tvline.com/2335536/what-to-watch-december-6-2026-tv-shows-movies-streaming/",
+        "source": "TVLine"
+      },
+      {
+        "title": "‘The Chosen’ Season 6, Episode 6 Release Date: Here’s When The Streaming Finale Comes To Prime Video",
+        "url": "https://www.forbes.com/sites/erikkain/2026/12/05/the-chosen-season-6-episode-6-release-time-prime-video-finale/",
+        "source": "Forbes"
       }
     ]
   }
