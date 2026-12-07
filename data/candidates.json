@@ -1,24 +1,47 @@
 [
   {
     "geo": "IN",
-    "title": "sabarimala virtual q",
-    "traffic": 500,
-    "pubDate": "Sun, 6 Dec 2026 20:30:00 -0800",
+    "title": "nagaland united sc vs chanmari fc standings",
+    "traffic": 1000,
+    "pubDate": "Mon, 7 Dec 2026 08:30:00 -0800",
     "news": [
       {
-        "title": "Sabarimala pilgrimage season in Keralam sees judicial interventions of unprecedented scale",
-        "url": "https://www.thehindu.com/news/national/kerala/sabarimala-pilgrimage-season-in-keralam-sees-judicial-interventions-of-unprecedented-scale/article71783769.ece",
-        "source": "The Hindu"
+        "title": "Chanmari FC's Thrilling Victory Over Nagaland United SC",
+        "url": "https://www.rediff.com/sports/report/chanmari-fc-stun-league-leaders-nagaland-united/20261207.htm",
+        "source": "Rediff.com"
       },
       {
-        "title": "Sabarimala: HC orders action against travel agencies misusing online room bookings",
-        "url": "https://theprint.in/india/sabarimala-hc-orders-action-against-travel-agencies-misusing-online-room-bookings/3118999/",
-        "source": "ThePrint"
+        "title": "Nagaland United face Chanmari FC in Hornbill-season IFL clash",
+        "url": "https://nagalandtribune.in/nagaland-united-face-chanmari-fc-in-hornbill-season-ifl-clash/",
+        "source": "Nagaland Tribune"
       },
       {
-        "title": "Spot booking woes persist at Chengannur",
-        "url": "https://timesofindia.indiatimes.com/city/kochi/spot-booking-woes-persist-at-chengannur/articleshow/136504176.cms",
-        "source": "The Times of India"
+        "title": "Chanmari FC face Nagaland United in bid to halt winning streak",
+        "url": "https://thenewsmill.com/2026/12/chanmari-fc-face-nagaland-united-in-bid-to-halt-winning-streak/",
+        "source": "The News Mill"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "who won ticket to finale in bigg boss 20",
+    "traffic": 1000,
+    "pubDate": "Mon, 7 Dec 2026 08:10:00 -0800",
+    "news": [
+      {
+        "title": "Bigg Boss Bangla 3: Rajveer Dey Wins Trophy, Takes Home Rs 25 Lakh Cash Prize",
+        "url": "https://www.ndtv.com/entertainment/bigg-boss-bangla-3-rajveer-dey-beats-durnibar-saha-to-win-the-trophy-takes-home-rs-25-lakh-prize-money-12427460",
+        "source": "NDTV"
+      },
+      {
+        "title": "Bigg Boss Bangla Season 3 finale: When and where to watch Sourav Ganguly-hosted reality show on OTT? Check",
+        "url": "https://m.economictimes.com/entertainment/ott/bigg-boss-bangla-season-3-finale-when-and-where-to-watch-sourav-ganguly-hosted-reality-show-on-ott-check-list-of-finalists-prize-money-and-more/articleshow/136491774.cms",
+        "source": "The Economic Times"
+      },
+      {
+        "title": "Rajveer Dey emerges winner of Bigg Boss Bangla Season 3; Durnibar Saha is first runner-up",
+        "url": "https://www.aninews.in/news/entertainment/out-of-box/rajveer-dey-emerges-winner-of-bigg-boss-bangla-season-3-durnibar-saha-is-first-runner-up20261207180205",
+        "source": "ANI News"
       }
     ]
   }
