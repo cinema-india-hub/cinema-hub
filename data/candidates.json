@@ -1,47 +1,24 @@
 [
   {
-    "geo": "US",
-    "title": "montreal canadiens",
-    "traffic": 500,
-    "pubDate": "Tue, 8 Dec 2026 18:30:00 -0800",
+    "geo": "IN",
+    "title": "ispl live score",
+    "traffic": 200,
+    "pubDate": "Wed, 9 Dec 2026 06:40:00 -0800",
     "news": [
       {
-        "title": "The Montreal Canadiens’ offense has dried up. Is it time to worry yet?",
-        "url": "https://www.nytimes.com/athletic/7845696/2026/12/08/montreal-canadiens-scoring-woes/",
-        "source": "The New York Times"
+        "title": "Chennai Singams beat Tiigers of Kolkata in ISPL opener",
+        "url": "https://theprint.in/sport/chennai-singams-beat-tiigers-of-kolkata-in-ispl-opener/3119496/",
+        "source": "ThePrint"
       },
       {
-        "title": "Sense of urgency envelops Canadiens as losses mount",
-        "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/montreal-canadiens-habs-losses-sense-of-urgency-josh-anderson-jacob-fowler/",
-        "source": "Montreal Gazette"
+        "title": "Goa CM Pramod Sawant invites cricket fans to watch ISPL Season 4",
+        "url": "https://timesofindia.indiatimes.com/short-videos/briefs/goa-cm-pramod-sawant-invites-cricket-fans-to-watch-ispl-season-4/videoshow/136531200.cms",
+        "source": "The Times of India"
       },
       {
-        "title": "Postgame vs. OTT: Hutson",
-        "url": "https://www.nhl.com/canadiens/video/postgame-vs-ott-hutson-6409365542112",
-        "source": "NHL.com"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "miami vice",
-    "traffic": 500,
-    "pubDate": "Tue, 8 Dec 2026 18:30:00 -0800",
-    "news": [
-      {
-        "title": "Colin Farrell’s ‘Miami Vice’ Officially Emerges as the Perfect ‘GTA VI’ Replacement",
-        "url": "https://collider.com/colin-farrell-miami-vice-streaming-starz-december-2026/",
-        "source": "Collider"
-      },
-      {
-        "title": "If You Love GTA VI, There's One Movie You Need to Watch Next",
-        "url": "https://lifehacker.com/entertainment/movies-like-grand-theft-auto-vi",
-        "source": "Lifehacker"
-      },
-      {
-        "title": "Criminal Vice City on screen: 10 movies and TV series in the spirit of GTA VI",
-        "url": "https://ixbt.games/en/articles/2026/11/29/kriminalnyi-vais-siti-na-ekrane-10-filmov-i-serialov-v-duxe-gta-vi.html",
-        "source": "iXBT.games"
+        "title": "Ajay Devgn's son Yug joins father as he interacts with Suriya and Hrithik Roshan at ISPL Season 4 opening ceremony in Goa; fans say 'All legend in one frame'",
+        "url": "https://www.moneycontrol.com/entertainment/ajay-devgn-s-son-yug-joins-father-as-he-interacts-with-suriya-and-hrithik-roshan-at-ispl-season-4-opening-ceremong-in-goa-fans-say-all-legend-in-one-frame-article-14098067.html",
+        "source": "Moneycontrol.com"
       }
     ]
   }
