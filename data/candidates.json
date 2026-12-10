@@ -1,24 +1,47 @@
 [
   {
-    "geo": "IN",
-    "title": "ispl live score",
+    "geo": "US",
+    "title": "eileen gu",
     "traffic": 200,
-    "pubDate": "Wed, 9 Dec 2026 06:40:00 -0800",
+    "pubDate": "Wed, 9 Dec 2026 22:40:00 -0800",
     "news": [
       {
-        "title": "Chennai Singams beat Tiigers of Kolkata in ISPL opener",
-        "url": "https://theprint.in/sport/chennai-singams-beat-tiigers-of-kolkata-in-ispl-opener/3119496/",
-        "source": "ThePrint"
+        "title": "Eileen Gu provides injury update after dislocating shoulder ahead of freestyle skiing World Cup season: “Be back soon”",
+        "url": "https://www.olympics.com/en/news/eileen-gu-injury-update-shoulder-freestyle-skiing-world-cup-season-back-soon",
+        "source": "Olympics"
       },
       {
-        "title": "Goa CM Pramod Sawant invites cricket fans to watch ISPL Season 4",
-        "url": "https://timesofindia.indiatimes.com/short-videos/briefs/goa-cm-pramod-sawant-invites-cricket-fans-to-watch-ispl-season-4/videoshow/136531200.cms",
-        "source": "The Times of India"
+        "title": "Eileen Gu to miss Freestyle Ski World Cup event in China with dislocated shoulder - The Athletic",
+        "url": "https://www.nytimes.com/athletic/7844775/2026/12/07/eileen-gu-world-cup-china-shoulder-injury/",
+        "source": "The New York Times"
       },
       {
-        "title": "Ajay Devgn's son Yug joins father as he interacts with Suriya and Hrithik Roshan at ISPL Season 4 opening ceremony in Goa; fans say 'All legend in one frame'",
-        "url": "https://www.moneycontrol.com/entertainment/ajay-devgn-s-son-yug-joins-father-as-he-interacts-with-suriya-and-hrithik-roshan-at-ispl-season-4-opening-ceremong-in-goa-fans-say-all-legend-in-one-frame-article-14098067.html",
-        "source": "Moneycontrol.com"
+        "title": "Eileen Gu Injured During Pre-Season Training Camp in Austria",
+        "url": "https://snowbrains.com/eileen-gu-injured-during-pre-season-training-camp-in-austria/",
+        "source": "SnowBrains"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "amy poehler",
+    "traffic": 200,
+    "pubDate": "Wed, 9 Dec 2026 22:30:00 -0800",
+    "news": [
+      {
+        "title": "‘Dig’ Pilot to Get Special Airing on NBC",
+        "url": "https://variety.com/2026/tv/news/dig-pilot-airing-on-nbc-1236968847/",
+        "source": "Variety"
+      },
+      {
+        "title": "Peacock’s Amy Poehler Comedy ‘Dig’ To Get NBC Airing",
+        "url": "https://deadline.com/2026/12/peacock-amy-poehler-comedy-dig-nbc-airing-1237244181/",
+        "source": "Deadline"
+      },
+      {
+        "title": "Hugh Laurie’s New 10-Part Bestselling Series Sets Major Release Amid Season 2 Wait",
+        "url": "https://www.imdb.com/news/ni66147505/?ref_=ttnw_art_perm",
+        "source": "IMDb"
       }
     ]
   }
