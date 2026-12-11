@@ -1,47 +1,93 @@
 [
   {
-    "geo": "US",
-    "title": "eileen gu",
-    "traffic": 200,
-    "pubDate": "Wed, 9 Dec 2026 22:40:00 -0800",
+    "geo": "IN",
+    "title": "apple ios 27.3 release date",
+    "traffic": 500,
+    "pubDate": "Thu, 10 Dec 2026 17:30:00 -0800",
     "news": [
       {
-        "title": "Eileen Gu provides injury update after dislocating shoulder ahead of freestyle skiing World Cup season: “Be back soon”",
-        "url": "https://www.olympics.com/en/news/eileen-gu-injury-update-shoulder-freestyle-skiing-world-cup-season-back-soon",
-        "source": "Olympics"
+        "title": "iOS 27.3 Launches Next Week: Here's What's New",
+        "url": "https://www.macrumors.com/2026/12/09/ios-27-3-whats-new/",
+        "source": "MacRumors"
       },
       {
-        "title": "Eileen Gu to miss Freestyle Ski World Cup event in China with dislocated shoulder - The Athletic",
-        "url": "https://www.nytimes.com/athletic/7844775/2026/12/07/eileen-gu-world-cup-china-shoulder-injury/",
-        "source": "The New York Times"
+        "title": "Apple is bringing a cool new feature to iOS 27.3 that can protect your eyes and save battery life",
+        "url": "https://www.phonearena.com/news/new-ios-27.3-feature-protects-eyes-saves-battery-life_id185431",
+        "source": "PhoneArena"
       },
       {
-        "title": "Eileen Gu Injured During Pre-Season Training Camp in Austria",
-        "url": "https://snowbrains.com/eileen-gu-injured-during-pre-season-training-camp-in-austria/",
-        "source": "SnowBrains"
+        "title": "4 New Features Coming To Your iPhone In iOS 27.3",
+        "url": "https://www.slashgear.com/2340998/best-new-features-iphone-ios-27-3/",
+        "source": "SlashGear"
       }
     ]
   },
   {
     "geo": "US",
-    "title": "amy poehler",
-    "traffic": 200,
-    "pubDate": "Wed, 9 Dec 2026 22:30:00 -0800",
+    "title": "jean smart",
+    "traffic": 500,
+    "pubDate": "Thu, 10 Dec 2026 17:50:00 -0800",
     "news": [
       {
-        "title": "‘Dig’ Pilot to Get Special Airing on NBC",
-        "url": "https://variety.com/2026/tv/news/dig-pilot-airing-on-nbc-1236968847/",
+        "title": "2027 Golden Globes Nominations: Complete List of Nominees",
+        "url": "https://editorial.rottentomatoes.com/article/2027-golden-globe-nominations/",
+        "source": "Rotten Tomatoes"
+      },
+      {
+        "title": "Golden Globes 2027 Snubs: The Stars of ‘Dune: Part Three’ Are Shut Out",
+        "url": "https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html",
+        "source": "The New York Times"
+      },
+      {
+        "title": "Every Movie Nominated for a Golden Globe This Year, Ranked by Critics",
+        "url": "https://www.businessinsider.com/golden-globes-movies-nominees-ranked-by-critics-2026-12",
+        "source": "Business Insider"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "fallout season 3",
+    "traffic": 500,
+    "pubDate": "Thu, 10 Dec 2026 17:40:00 -0800",
+    "news": [
+      {
+        "title": "‘Fallout’ Season 3 Teaser Debuts at Game Awards, Series to Return in Summer 2027",
+        "url": "https://variety.com/2026/tv/news/fallout-season-3-teaser-release-summer-2027-1236971984/",
         "source": "Variety"
       },
       {
-        "title": "Peacock’s Amy Poehler Comedy ‘Dig’ To Get NBC Airing",
-        "url": "https://deadline.com/2026/12/peacock-amy-poehler-comedy-dig-nbc-airing-1237244181/",
-        "source": "Deadline"
+        "title": "Fallout Season 3: Release Date, Cast and What We Know",
+        "url": "https://adigitalboom.com/culture/fallout-season-3/",
+        "source": "Digital Boom"
       },
       {
-        "title": "Hugh Laurie’s New 10-Part Bestselling Series Sets Major Release Amid Season 2 Wait",
-        "url": "https://www.imdb.com/news/ni66147505/?ref_=ttnw_art_perm",
-        "source": "IMDb"
+        "title": "Fallout Season 3 debut trailer teases Liberty Prime and release window",
+        "url": "https://www.gamingbible.com/news/tv-and-film/fallout-season-3-reveal-783870-20261211",
+        "source": "GAMINGbible"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "dnk movie",
+    "traffic": 200,
+    "pubDate": "Thu, 10 Dec 2026 17:30:00 -0800",
+    "news": [
+      {
+        "title": "Mouli's 'DNK' Sets Netflix Release Date, Streaming in Five Languages",
+        "url": "https://flipit.money/flips/moulis-dnk-sets-netflix-release-date-streaming-in-five-languages",
+        "source": "FlipItMoney"
+      },
+      {
+        "title": "Mouli’s DNK is all set to stream on OTT",
+        "url": "https://www.cinemaexpress.com/telugu/news/2026/Dec/10/moulis-dnk-is-all-set-to-stream-on-ott",
+        "source": "Cinema Express"
+      },
+      {
+        "title": "Donga Naa Koduku OTT Release Date: When and Where to Watch Mouli Tanuj Prasanth-Starrer Comedy Online",
+        "url": "https://www.gadgets360.com/entertainment/news/donga-naa-koduku-ott-release-date-when-and-where-to-watch-online-netflix-12439890",
+        "source": "Gadgets 360"
       }
     ]
   }
