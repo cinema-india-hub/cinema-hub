@@ -1,93 +1,24 @@
 [
   {
-    "geo": "US",
-    "title": "netflix stock",
-    "traffic": 2000,
-    "pubDate": "Fri, 11 Dec 2026 09:30:00 -0800",
-    "news": [
-      {
-        "title": "Netflix Says Subscribers Stuck Around After Its Latest Price Increase. Here's What I Think of the Stock Now.",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-says-subscribers-stuck-around-160302787.html",
-        "source": "Yahoo Finance"
-      },
-      {
-        "title": "Netflix Stock Is Down 36%. Here Are 5 Reasons 2027 Could Be Better.",
-        "url": "https://www.fool.com/investing/2026/12/11/netflix-stock-is-down-36-here-are-5-reasons-2027-could-be-better/",
-        "source": "The Motley Fool"
-      },
-      {
-        "title": "Netflix: Too Much Pessimism Reflected In Multiple (NASDAQ:NFLX)",
-        "url": "https://seekingalpha.com/article/4976873-netflix-too-much-pessimism-reflected-in-multiple",
-        "source": "Seeking Alpha"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "netflix world cup",
-    "traffic": 1000,
-    "pubDate": "Fri, 11 Dec 2026 09:30:00 -0800",
-    "news": [
-      {
-        "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
-        "url": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
-        "source": "ESPN"
-      },
-      {
-        "title": "Netflix beats out Fox to US World Cup TV rights in 2030 and 2034",
-        "url": "https://www.cnn.com/2026/12/11/media/netflix-world-cup-fox-tv-us-rights",
-        "source": "CNN"
-      },
-      {
-        "title": "Exclusive | Netflix wins rights to FIFA World Cup — as rival says deal puts US soccer momentum in ‘jeopardy’",
-        "url": "https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/",
-        "source": "New York Post"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "ryan reynolds",
-    "traffic": 500,
-    "pubDate": "Fri, 11 Dec 2026 10:00:00 -0800",
-    "news": [
-      {
-        "title": "Hugh Jackman and Ryan Reynolds Show Off Their Superhero Physiques During Shirtless Beach Outing in Australia",
-        "url": "https://people.com/hugh-jackman-ryan-reynolds-show-off-superhero-physiques-shirtless-beach-australia-12364421",
-        "source": "People.com"
-      },
-      {
-        "title": "Hollywood hunks strip off on Bondi Beach",
-        "url": "https://www.news.com.au/entertainment/celebrity-life/celebrity-photos/hollywood-hunks-ryan-reynolds-and-hugh-jackman-strip-off-on-bondi-beach/news-story/e62af8cc1e32b52e0ad5d68b0411790b",
-        "source": "News.com.au"
-      },
-      {
-        "title": "I spent an evening with Hugh Jackman and Ryan Reynolds, but you’ll have to take my word for it",
-        "url": "https://www.nine.com.au/entertainment/celebrity/hugh-jackman-ryan-reynolds-sydney-event-evening-with-what-happened-20261211-p61llx.html",
-        "source": "Nine.com.au"
-      }
-    ]
-  },
-  {
     "geo": "IN",
-    "title": "shahid kapoor",
+    "title": "it takes another two game",
     "traffic": 200,
-    "pubDate": "Fri, 11 Dec 2026 10:20:00 -0800",
+    "pubDate": "Sat, 12 Dec 2026 02:00:00 -0800",
     "news": [
       {
-        "title": "Shahid Kapoor dismisses film-OTT divide, says it is driven by insecurity",
-        "url": "https://www.telegraphindia.com/entertainment/shahid-kapoor-dismisses-film-ott-divide-says-it-is-driven-by-insecurity/cid/2193883",
-        "source": "Telegraph India"
+        "title": "‘It Takes Two’ Video Game Sequel Coming in 2028",
+        "url": "https://variety.com/2026/gaming/news/it-takes-two-sequel-game-1236972144/",
+        "source": "Variety"
       },
       {
-        "title": "Shahid Kapoor Challenges OTT Vs Film Debate, Calls It A Sign Of 'Insecurity'",
-        "url": "https://www.ndtvprofit.com/entertainment/shahid-kapoor-breaks-silence-on-film-vs-ott-debate-says-he-doesn-t-think-there-are-any-boundaries-12448662",
-        "source": "NDTV Profit"
+        "title": "It Takes Another Two",
+        "url": "https://in.ign.com/it-takes-another-two",
+        "source": "IGN India"
       },
       {
-        "title": "Shahid Kapoor says boundaries between OTT and theatres are not real, come from ‘a place of insecurity’ among actors | Bollywood",
-        "url": "https://www.hindustantimes.com/entertainment/bollywood/shahid-kapoor-says-boundaries-between-ott-and-theatres-are-not-real-come-from-a-place-of-insecurity-among-actors-shah-rukh-khan-amitabh-bachchan-101796954878116.html",
-        "source": "Hindustan Times"
+        "title": "It Takes Another Two Teaser Shows Rose, Cody and a Returning Cutie the Elephant",
+        "url": "https://aroundprague.cz/en/news/technology/it-takes-another-two-teaser-shows-rose-cody-and-a-returning-cutie-the-elephant",
+        "source": "Around Prague"
       }
     ]
   }
