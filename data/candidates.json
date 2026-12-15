@@ -1,1 +1,71 @@
-[]
+[
+  {
+    "geo": "IN",
+    "title": "jack edwards",
+    "traffic": 1000,
+    "pubDate": "Tue, 15 Dec 2026 00:20:00 -0800",
+    "news": [
+      {
+        "title": "BBL previews: Eyes on Khawaja for Brisbane Heat, new era for Sydney Sixers",
+        "url": "https://www.cricinfo.com/story/bbl-2026-27-previews-brisbane-heat-and-sydney-sixers-1566404",
+        "source": "Cricinfo"
+      },
+      {
+        "title": "Heat back youth in BBL|16 amid early-season challenges",
+        "url": "https://www.cricket.com.au/news/4622949/brisbane-heat-bbl16-big-bash-league-season-preview-injuries-young-talent-new-captain-coach-james-hopes-mcsweeney-labuschagne-khawaja-bartlett-johnson-vidler-weibgen",
+        "source": "cricket.com.au"
+      },
+      {
+        "title": "BBL: Nathan McSweeney replaces Usman Khawaja as Brisbane Heat captain amid fresh Sandpapergate fallout",
+        "url": "https://sports.yahoo.com/general/articles/bbl-nathan-mcsweeney-replaces-usman-150900734.html",
+        "source": "Yahoo Sports"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "chicago weather snowfall",
+    "traffic": 1000,
+    "pubDate": "Mon, 14 Dec 2026 23:40:00 -0800",
+    "news": [
+      {
+        "title": "Winter weather advisory issued for parts of area as snow continues to fall",
+        "url": "https://www.nbcchicago.com/news/local/significant-weather-alert-issued-for-parts-of-chicago-area-as-snow-continues-to-fall/4029379/",
+        "source": "NBC 5 Chicago"
+      },
+      {
+        "title": "Monday forecast: Chicagoland’s first accumulating snowfall of the season",
+        "url": "https://wgntv.com/weather/chicago-weather-monday-12142026/",
+        "source": "WGN-TV"
+      },
+      {
+        "title": "First snow of season hits Chicago, setting record",
+        "url": "https://chicago.suntimes.com/weather/2026/12/14/first-snow-record",
+        "source": "Chicago Sun-Times"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "iman vellani",
+    "traffic": 200,
+    "pubDate": "Tue, 15 Dec 2026 00:00:00 -0800",
+    "news": [
+      {
+        "title": "‘Avengers: Doomsday’ Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
+        "url": "https://www.imdb.com/news/ni66148851/?ref_=hm_tpnw_tp_2",
+        "source": "IMDb"
+      },
+      {
+        "title": "Avengers: Doomsday’s Big Casting Spoiler Was Ruined by Andy Serkis Nearly a Year Ago",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-big-casting-spoiler-181637895.html",
+        "source": "Yahoo"
+      },
+      {
+        "title": "‘Avengers: Doomsday’ Cast Officially Adds Iman Vellani as Ms. Marvel",
+        "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-iman-vellani-ms-marvel-return/",
+        "source": "TheWrap"
+      }
+    ]
+  }
+]
