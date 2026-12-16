@@ -1,47 +1,93 @@
 [
   {
-    "geo": "IN",
-    "title": "arshad warsi",
-    "traffic": 5000,
-    "pubDate": "Wed, 16 Dec 2026 07:50:00 -0800",
+    "geo": "US",
+    "title": "pluribus season 2",
+    "traffic": 2000,
+    "pubDate": "Wed, 16 Dec 2026 15:00:00 -0800",
     "news": [
       {
-        "title": "Ram Gopal Varma calls Shah Rukh Khan’s King trailer ‘Avengers ka baap’",
-        "url": "https://theprint.in/entertainment/ram-gopal-varma-shah-rukh-khan-king-trailer-avengers/3127517/",
-        "source": "ThePrint"
+        "title": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts",
+        "url": "https://www.huffpost.com/entry/rhea-seehorn-red-carpet-julia-roberts-jimmy-kimmel_n_6b22ea63e4b04054410085bc",
+        "source": "HuffPost"
       },
       {
-        "title": "‘King’ makers’ play",
-        "url": "https://bangaloremirror.indiatimes.com/entertainment/bollywood/king-makers-play/articleshow/136764072.cms",
-        "source": "Bangalore Mirror"
+        "title": "‘Pluribus’ Season 2: Rhea Seehorn Reveals Episode Count & Shares Filming Update",
+        "url": "https://www.justjared.com/2026/12/16/pluribus-season-2-episode-count-filming-update-rhea-seehorn/",
+        "source": "Just Jared"
       },
       {
-        "title": "Shah Rukh Khan Hosts Special King Event For Exhibitors; Unveils 4-Minute Footage & Requests 18,000 Shows",
-        "url": "https://www.idiva.com/entertainment/bollywood/shah-rukh-khan-special-king-event-exhibitors-unveils-four-minute-footage-requests-18000-shows/18099275",
-        "source": "iDiva"
+        "title": "Rhea Seehorn on Shooting PLURIBUS Season 2 and a Red Carpet Mix-Up",
+        "url": "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216",
+        "source": "BroadwayWorld"
       }
     ]
   },
   {
     "geo": "US",
-    "title": "kathryn newton",
-    "traffic": 500,
-    "pubDate": "Wed, 16 Dec 2026 07:20:00 -0800",
+    "title": "the hunger games",
+    "traffic": 1000,
+    "pubDate": "Wed, 16 Dec 2026 15:20:00 -0800",
     "news": [
       {
-        "title": "Kathryn Newton Talks Highly Anticipated ‘Avengers: Doomsday’",
-        "url": "https://www.today.com/video/kathryn-newton-talks-highly-anticipated-avengers-doomsday-275368517977",
-        "source": "TODAY.com"
+        "title": "‘The Hunger Games’ Latest Prequel Officially Removed From Over 400 Theaters",
+        "url": "https://collider.com/the-hunger-games-sunrise-on-the-reaping-box-office-theater-loss/",
+        "source": "Collider"
       },
       {
-        "title": "Deadline Hollywood. LISA · SaWaDiKa. Kathryn Newton takes the carpet for the #AvengersDoomsday LA premiere",
-        "url": "https://www.facebook.com/deadline/videos/kathryn-newton-takes-the-carpet-for-the-avengersdoomsday-la-premiere/1179398514574949/",
-        "source": "Facebook"
+        "title": "Was ‘The Hunger Games: Sunrise on the Reaping’ Dropped From Theaters? What to Know & When You Can Watch at Home",
+        "url": "https://www.imdb.com/news/ni66154477/?ref_=int_nwr_1",
+        "source": "IMDb"
       },
       {
-        "title": "Kathryn Newton has something she's especially curious to find out about in 'Avengers: Doomsday'",
-        "url": "https://abc7ny.com/videoClip/20166523/",
-        "source": "ABC7 New York"
+        "title": "'Sunrise on the Reaping' built its box office run on a 2024 book deal",
+        "url": "https://qz.com/how-sunrise-on-the-reaping-went-from-surprise-book-announcement-to-a-554-8-million-box-office-run",
+        "source": "qz.com"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "alicia tournebize",
+    "traffic": 500,
+    "pubDate": "Wed, 16 Dec 2026 15:20:00 -0800",
+    "news": [
+      {
+        "title": "South Carolina's Alicia Tournebize dunks, joins Watkins in college hoops feat",
+        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50762329/south-carolina-alicia-tournebize-dunks-wofford",
+        "source": "ESPN"
+      },
+      {
+        "title": "South Carolina vs. Gardner-Webb Dec 28, 2026 - Game Center",
+        "url": "https://www.secsports.com/game-center/33097-south-carolina-vs-gardner-webb",
+        "source": "Southeastern Conference"
+      },
+      {
+        "title": "South Carolina vs. Wofford Women's Basketball: Start Time, Streaming Live, TV Channel, How to Watch",
+        "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/south-carolina-vs-wofford-womens-basketball-free-live-stream-tv-channel-how-to-watch/",
+        "source": "Bleacher Nation"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "hindi",
+    "traffic": 200,
+    "pubDate": "Wed, 16 Dec 2026 14:50:00 -0800",
+    "news": [
+      {
+        "title": "10 Best Hindi Songs of 2026",
+        "url": "https://www.rediff.com/movies/special/10-best-hindi-songs-of-2026/20261216.htm",
+        "source": "Rediff.com"
+      },
+      {
+        "title": "The Music Roundtable 2026 with Anupama Chopra | THR India x Amazon Music",
+        "url": "https://www.hollywoodreporterindia.com/thr-video/thr-roundtable/the-music-roundtable-2026-with-anupama-chopra-thr-india-x-amazon-music",
+        "source": "The Hollywood Reporter India"
+      },
+      {
+        "title": "Bollywood music in 2026: A year of remixes, reinvention and new rhythms",
+        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/music/news/bollywood-music-in-2026-a-year-of-remixes-reinvention-and-new-rhythms/articleshow/136745254.cms",
+        "source": "The Times of India"
       }
     ]
   }
