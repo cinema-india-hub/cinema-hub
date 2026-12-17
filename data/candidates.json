@@ -1,93 +1,24 @@
 [
   {
     "geo": "US",
-    "title": "pluribus season 2",
-    "traffic": 2000,
-    "pubDate": "Wed, 16 Dec 2026 15:00:00 -0800",
+    "title": "nba trade deadline",
+    "traffic": 200,
+    "pubDate": "Wed, 16 Dec 2026 19:20:00 -0800",
     "news": [
       {
-        "title": "Emmy Winner Recalls Wildly Humbling Red Carpet Moment With Julia Roberts",
-        "url": "https://www.huffpost.com/entry/rhea-seehorn-red-carpet-julia-roberts-jimmy-kimmel_n_6b22ea63e4b04054410085bc",
-        "source": "HuffPost"
-      },
-      {
-        "title": "‘Pluribus’ Season 2: Rhea Seehorn Reveals Episode Count & Shares Filming Update",
-        "url": "https://www.justjared.com/2026/12/16/pluribus-season-2-episode-count-filming-update-rhea-seehorn/",
-        "source": "Just Jared"
-      },
-      {
-        "title": "Rhea Seehorn on Shooting PLURIBUS Season 2 and a Red Carpet Mix-Up",
-        "url": "https://www.broadwayworld.com/bwwtv/article/Rhea-Seehorn-on-Shooting-PLURIBUS-Season-2-and-a-Red-Carpet-Mix-Up-20261216",
-        "source": "BroadwayWorld"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "the hunger games",
-    "traffic": 1000,
-    "pubDate": "Wed, 16 Dec 2026 15:20:00 -0800",
-    "news": [
-      {
-        "title": "‘The Hunger Games’ Latest Prequel Officially Removed From Over 400 Theaters",
-        "url": "https://collider.com/the-hunger-games-sunrise-on-the-reaping-box-office-theater-loss/",
-        "source": "Collider"
-      },
-      {
-        "title": "Was ‘The Hunger Games: Sunrise on the Reaping’ Dropped From Theaters? What to Know & When You Can Watch at Home",
-        "url": "https://www.imdb.com/news/ni66154477/?ref_=int_nwr_1",
-        "source": "IMDb"
-      },
-      {
-        "title": "'Sunrise on the Reaping' built its box office run on a 2024 book deal",
-        "url": "https://qz.com/how-sunrise-on-the-reaping-went-from-surprise-book-announcement-to-a-554-8-million-box-office-run",
-        "source": "qz.com"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "alicia tournebize",
-    "traffic": 500,
-    "pubDate": "Wed, 16 Dec 2026 15:20:00 -0800",
-    "news": [
-      {
-        "title": "South Carolina's Alicia Tournebize dunks, joins Watkins in college hoops feat",
-        "url": "https://www.espn.com/womens-college-basketball/story/_/id/50762329/south-carolina-alicia-tournebize-dunks-wofford",
+        "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+        "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
         "source": "ESPN"
       },
       {
-        "title": "South Carolina vs. Gardner-Webb Dec 28, 2026 - Game Center",
-        "url": "https://www.secsports.com/game-center/33097-south-carolina-vs-gardner-webb",
-        "source": "Southeastern Conference"
+        "title": "Anthony Davis, Julius Randle among 14 players to watch as NBA trade season opens",
+        "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html",
+        "source": "Yahoo Sports"
       },
       {
-        "title": "South Carolina vs. Wofford Women's Basketball: Start Time, Streaming Live, TV Channel, How to Watch",
-        "url": "https://www.bleachernation.com/how-to-watch/2026/12/11/south-carolina-vs-wofford-womens-basketball-free-live-stream-tv-channel-how-to-watch/",
-        "source": "Bleacher Nation"
-      }
-    ]
-  },
-  {
-    "geo": "IN",
-    "title": "hindi",
-    "traffic": 200,
-    "pubDate": "Wed, 16 Dec 2026 14:50:00 -0800",
-    "news": [
-      {
-        "title": "10 Best Hindi Songs of 2026",
-        "url": "https://www.rediff.com/movies/special/10-best-hindi-songs-of-2026/20261216.htm",
-        "source": "Rediff.com"
-      },
-      {
-        "title": "The Music Roundtable 2026 with Anupama Chopra | THR India x Amazon Music",
-        "url": "https://www.hollywoodreporterindia.com/thr-video/thr-roundtable/the-music-roundtable-2026-with-anupama-chopra-thr-india-x-amazon-music",
-        "source": "The Hollywood Reporter India"
-      },
-      {
-        "title": "Bollywood music in 2026: A year of remixes, reinvention and new rhythms",
-        "url": "https://timesofindia.indiatimes.com/entertainment/hindi/music/news/bollywood-music-in-2026-a-year-of-remixes-reinvention-and-new-rhythms/articleshow/136745254.cms",
-        "source": "The Times of India"
+        "title": "Five NBA Trades That Make Too Much Sense",
+        "url": "https://www.theringer.com/2026/12/14/nba/five-nba-trades-nikola-jokic-denver-nuggets-devin-booker",
+        "source": "The Ringer"
       }
     ]
   }
