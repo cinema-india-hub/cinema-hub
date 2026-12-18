@@ -1,24 +1,70 @@
 [
   {
-    "geo": "US",
-    "title": "doomsday end credit scenes",
-    "traffic": 500,
-    "pubDate": "Thu, 17 Dec 2026 13:10:00 -0800",
+    "geo": "IN",
+    "title": "avenger doomsday review",
+    "traffic": 20000,
+    "pubDate": "Thu, 17 Dec 2026 18:20:00 -0800",
     "news": [
       {
-        "title": "How Many Post-Credits Scenes Does Avengers: Doomsday Have? Here's Your Spoiler-Free Answer",
-        "url": "https://www.bgr.com/2348710/avengers-doomsday-how-many-post-credits-scenes/",
-        "source": "BGR"
-      },
-      {
-        "title": "Marvel Fans Ticked as Disney Confirms ‘Avengers: Doomsday’ Post-Credit Scenes Won’t Play in Every Theater",
-        "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-fans-ticked-disney-confirms-175857866.html",
-        "source": "Yahoo"
-      },
-      {
-        "title": "Why Even Indie Theaters Are Warming to Disney’s Infinity Vision",
-        "url": "https://www.indiewire.com/news/business/indie-theaters-disney-infinity-vision-avengers-doomsday-1235236753/",
+        "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+        "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
         "source": "IndieWire"
+      },
+      {
+        "title": "Hollywood roared back in 2026 as media underwent transformation",
+        "url": "https://www.reuters.com/business/media-telecom/2026-box-office-roared-back-media-underwent-transformation-2026-12-17/",
+        "source": "Reuters"
+      },
+      {
+        "title": "“Avengers: Doomsday” Is an Apocalyptic Slog",
+        "url": "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog",
+        "source": "The New Yorker"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "izzy starck volleyball",
+    "traffic": 500,
+    "pubDate": "Thu, 17 Dec 2026 18:30:00 -0800",
+    "news": [
+      {
+        "title": "The killer mindset at the NCAA volleyball final four",
+        "url": "https://www.espn.com/college-sports/story/_/id/50799603/2026-ncaa-volleyball-final-four-making-kill",
+        "source": "ESPN"
+      },
+      {
+        "title": "Pitt volleyball swept Final Four foe Wisconsin early this season. Much has changed since then.",
+        "url": "https://www.post-gazette.com/sports/colleges/pitt/pitt-volleyball-final-four-ZX362LL2INB37CWPANVPIXQPOY/",
+        "source": "Pittsburgh Post-Gazette"
+      },
+      {
+        "title": "Pitt Panthers volleyball squad faces injury question heading into Final Four",
+        "url": "https://www.wesanews.org/sports/2026-12-17/pitt-panthers-volleyball-squad-faces-injury-question-heading-into-final-four",
+        "source": "90.5 WESA"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "give me some sugah true story",
+    "traffic": 200,
+    "pubDate": "Thu, 17 Dec 2026 18:20:00 -0800",
+    "news": [
+      {
+        "title": "Taraji P. Henson Reveals Why Tasha Smith Is the Biggest Miracle in Her Life Right Now",
+        "url": "https://www.ebony.com/taraji-p-henson-tasha-smith-give-me-some-sugah-interview/",
+        "source": "EBONY Magazine"
+      },
+      {
+        "title": "‘Give Me Some Sugah’ Review: Holiday Cheer and Tears",
+        "url": "https://www.nytimes.com/2026/12/16/movies/give-me-some-sugah-review.html",
+        "source": "The New York Times"
+      },
+      {
+        "title": "New Netflix movie ‘Give Me Some Sugah’ brings incredible reunion story to the screen",
+        "url": "https://chicago.suntimes.com/movies-and-tv/2026/12/16/give-me-some-sugah-netflix-movie-lenore-lindsey-vamarr-hunter",
+        "source": "Chicago Sun-Times"
       }
     ]
   }
