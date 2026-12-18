@@ -1,70 +1,47 @@
 [
   {
-    "geo": "IN",
-    "title": "avenger doomsday review",
-    "traffic": 20000,
-    "pubDate": "Thu, 17 Dec 2026 18:20:00 -0800",
+    "geo": "US",
+    "title": "florence pugh",
+    "traffic": 1000,
+    "pubDate": "Thu, 17 Dec 2026 23:30:00 -0800",
     "news": [
       {
-        "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-        "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/",
-        "source": "IndieWire"
+        "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
+        "url": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
+        "source": "Collider"
       },
       {
-        "title": "Hollywood roared back in 2026 as media underwent transformation",
-        "url": "https://www.reuters.com/business/media-telecom/2026-box-office-roared-back-media-underwent-transformation-2026-12-17/",
-        "source": "Reuters"
+        "title": "Black Widow Showcases Florence Pugh in Marvel Spy Action",
+        "url": "https://cwibc.co.id/en/black-widow-florence-pugh-marvel",
+        "source": "cwibc.co.id"
       },
       {
-        "title": "“Avengers: Doomsday” Is an Apocalyptic Slog",
-        "url": "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog",
-        "source": "The New Yorker"
+        "title": "Black Widow Establishes Florence Pughs Role in Marvels Future",
+        "url": "https://bsinews.id/en/black-widow-florence-pugh-marvel",
+        "source": "bsinews.id"
       }
     ]
   },
   {
     "geo": "US",
-    "title": "izzy starck volleyball",
-    "traffic": 500,
-    "pubDate": "Thu, 17 Dec 2026 18:30:00 -0800",
-    "news": [
-      {
-        "title": "The killer mindset at the NCAA volleyball final four",
-        "url": "https://www.espn.com/college-sports/story/_/id/50799603/2026-ncaa-volleyball-final-four-making-kill",
-        "source": "ESPN"
-      },
-      {
-        "title": "Pitt volleyball swept Final Four foe Wisconsin early this season. Much has changed since then.",
-        "url": "https://www.post-gazette.com/sports/colleges/pitt/pitt-volleyball-final-four-ZX362LL2INB37CWPANVPIXQPOY/",
-        "source": "Pittsburgh Post-Gazette"
-      },
-      {
-        "title": "Pitt Panthers volleyball squad faces injury question heading into Final Four",
-        "url": "https://www.wesanews.org/sports/2026-12-17/pitt-panthers-volleyball-squad-faces-injury-question-heading-into-final-four",
-        "source": "90.5 WESA"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "give me some sugah true story",
+    "title": "guardians of the galaxy",
     "traffic": 200,
-    "pubDate": "Thu, 17 Dec 2026 18:20:00 -0800",
+    "pubDate": "Thu, 17 Dec 2026 23:20:00 -0800",
     "news": [
       {
-        "title": "Taraji P. Henson Reveals Why Tasha Smith Is the Biggest Miracle in Her Life Right Now",
-        "url": "https://www.ebony.com/taraji-p-henson-tasha-smith-give-me-some-sugah-interview/",
-        "source": "EBONY Magazine"
+        "title": "Chris Pratt has an idea for Guardians Of The Galaxy Vol. 4 , in case you were wondering",
+        "url": "https://www.avclub.com/chris-pratt-idea-guardians-of-the-galaxy-vol-marvel-studios",
+        "source": "A.V. Club"
       },
       {
-        "title": "‘Give Me Some Sugah’ Review: Holiday Cheer and Tears",
-        "url": "https://www.nytimes.com/2026/12/16/movies/give-me-some-sugah-review.html",
-        "source": "The New York Times"
+        "title": "Chris Pratt Talks About What He Thinks Peter Quill/Star-Lord Is Up to Now and Pitches an Idea for the Character's Solo Movie",
+        "url": "https://geektyrant.com/news/chris-pratt-talks-about-what-he-thinks-peter-quillstar-lord-is-up-to-now-and-pitches-an-idea-for-the-characters-solo-movie",
+        "source": "GeekTyrant"
       },
       {
-        "title": "New Netflix movie ‘Give Me Some Sugah’ brings incredible reunion story to the screen",
-        "url": "https://chicago.suntimes.com/movies-and-tv/2026/12/16/give-me-some-sugah-netflix-movie-lenore-lindsey-vamarr-hunter",
-        "source": "Chicago Sun-Times"
+        "title": "Chris Pratt’s Star-Lord Solo Movie Idea Is Exactly What the Marvel Superhero Needs Next",
+        "url": "https://comicbook.com/movies/news/star-lord-mcu-return-chris-pratt-fish-out-of-water-guardians-of-the-galaxy-vol-3/",
+        "source": "ComicBook.com"
       }
     ]
   }
