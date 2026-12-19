@@ -1,70 +1,47 @@
 [
   {
-    "geo": "IN",
-    "title": "timothee chalamet",
-    "traffic": 2000,
-    "pubDate": "Sat, 19 Dec 2026 10:40:00 -0800",
+    "geo": "US",
+    "title": "terry bradshaw",
+    "traffic": 1000,
+    "pubDate": "Sat, 19 Dec 2026 15:10:00 -0800",
     "news": [
       {
-        "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
-        "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
-        "source": "Space"
+        "title": "Terry Bradshaw Recalls Unfair Media Treatment After Losing the Steelers' Starting QB Job Before Winning Super Bowls",
+        "url": "https://sports.yahoo.com/nfl/articles/terry-bradshaw-recalls-unfair-media-134738731.html",
+        "source": "Yahoo Sports"
       },
       {
-        "title": "Video: Denis Villeneuve Returns to the Desert for ‘Dune: Part Three’",
-        "url": "https://www.nytimes.com/video/movies/100000011297089/dune-part-three-scene.html",
-        "source": "The New York Times"
+        "title": "Before winning four Super Bowls, Terry Bradshaw faced a hurtful label that Pittsburgh Steelers never help",
+        "url": "https://timesofindia.indiatimes.com/sports/nfl/news/before-winning-four-super-bowls-terry-bradshaw-faced-a-hurtful-label-that-pittsburgh-steelers-never-helped-him-escape/articleshow/136886277.cms",
+        "source": "The Times of India"
       },
       {
-        "title": "Chani wouldn't do this",
-        "url": "https://mashable.com/entertainment/dune-part-three-chani",
-        "source": "Mashable"
+        "title": "I got a ton wrong about the Eagles this season. Time to correct the record. | Mike Sielski",
+        "url": "https://www.inquirer.com/eagles/2026-eagles-season-regrets-corrections-20261212.html",
+        "source": "Inquirer.com"
       }
     ]
   },
   {
     "geo": "US",
-    "title": "mr irrelevant",
-    "traffic": 2000,
-    "pubDate": "Sat, 19 Dec 2026 10:10:00 -0800",
+    "title": "razorback basketball",
+    "traffic": 200,
+    "pubDate": "Sat, 19 Dec 2026 15:20:00 -0800",
     "news": [
       {
-        "title": "David Corenswet Reveals He Gained Another 25 Lbs. After Playing Superman to Star as NFL Player in “Mr. Irrelevant”",
-        "url": "https://www.yahoo.com/entertainment/movies/articles/david-corenswet-reveals-gained-another-131500140.html",
-        "source": "Yahoo"
+        "title": "How to watch Arkansas vs. No. 11 Arizona, channel, stream, game time",
+        "url": "https://247sports.com/college/arkansas/article/how-to-watch-arkansas-arizona-basketball-channel-stream-game-time-294593863/",
+        "source": "247Sports"
       },
       {
-        "title": "How the NFL’s first ‘Mr. Irrelevant’ inspired Hollywood’s ‘Superman’ to portray Giants folk hero",
-        "url": "https://nypost.com/2026/12/19/sports/mr-irrelevant-biopic-rekindles-warm-memories-for-giants-teammates/",
-        "source": "New York Post"
+        "title": "What to watch for when Arizona men’s basketball faces Arkansas in Phoenix",
+        "url": "https://www.azdesertswarm.com/basketball/87187/arizona-wildcats-mens-basketball-preview-arkansas-razorbacks-tommy-lloyd-rj-godfrey-ivan-kharchenkov-2026",
+        "source": "Arizona Desert Swarm"
       },
       {
-        "title": "David Corenswet on Mr. Irrelevant, 'Superman: Man of Tomorrow' and DC Drama",
-        "url": "https://variety.com/2026/film/features/david-corenswet-mr-irrelevant-superman-man-of-tomorrow-dc-drama-1236975787/",
-        "source": "Variety"
-      }
-    ]
-  },
-  {
-    "geo": "IN",
-    "title": "deadpool",
-    "traffic": 500,
-    "pubDate": "Sat, 19 Dec 2026 10:30:00 -0800",
-    "news": [
-      {
-        "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
-        "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-        "source": "Rotten Tomatoes"
-      },
-      {
-        "title": "Avengers: Doomsday's Official CinemaScore Grade Is A Disappointment For Marvel",
-        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsdays-official-cinemascore-grade-162521798.html",
-        "source": "Yahoo"
-      },
-      {
-        "title": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
-        "url": "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock",
-        "source": "Morning Brew"
+        "title": "Arkansas basketball to face Arizona in rematch of last season's NCAA Tournament Sweet 16",
+        "url": "https://www.wholehogsports.com/news/2026/dec/18/arkansas-basketball-to-face-arizona-in-rematch-of-last-seasons-ncaa-tournament-sweet-16/",
+        "source": "Whole Hog Sports"
       }
     ]
   }
