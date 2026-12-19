@@ -1,1 +1,71 @@
-[]
+[
+  {
+    "geo": "IN",
+    "title": "timothee chalamet",
+    "traffic": 2000,
+    "pubDate": "Sat, 19 Dec 2026 10:40:00 -0800",
+    "news": [
+      {
+        "title": "'Dune: Part Three' vs 'Dune: Messiah': The 5 biggest changes between the movie and the book",
+        "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-vs-dune-messiah-the-5-biggest-changes-between-the-movie-and-the-book",
+        "source": "Space"
+      },
+      {
+        "title": "Video: Denis Villeneuve Returns to the Desert for ‘Dune: Part Three’",
+        "url": "https://www.nytimes.com/video/movies/100000011297089/dune-part-three-scene.html",
+        "source": "The New York Times"
+      },
+      {
+        "title": "Chani wouldn't do this",
+        "url": "https://mashable.com/entertainment/dune-part-three-chani",
+        "source": "Mashable"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "mr irrelevant",
+    "traffic": 2000,
+    "pubDate": "Sat, 19 Dec 2026 10:10:00 -0800",
+    "news": [
+      {
+        "title": "David Corenswet Reveals He Gained Another 25 Lbs. After Playing Superman to Star as NFL Player in “Mr. Irrelevant”",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/david-corenswet-reveals-gained-another-131500140.html",
+        "source": "Yahoo"
+      },
+      {
+        "title": "How the NFL’s first ‘Mr. Irrelevant’ inspired Hollywood’s ‘Superman’ to portray Giants folk hero",
+        "url": "https://nypost.com/2026/12/19/sports/mr-irrelevant-biopic-rekindles-warm-memories-for-giants-teammates/",
+        "source": "New York Post"
+      },
+      {
+        "title": "David Corenswet on Mr. Irrelevant, 'Superman: Man of Tomorrow' and DC Drama",
+        "url": "https://variety.com/2026/film/features/david-corenswet-mr-irrelevant-superman-man-of-tomorrow-dc-drama-1236975787/",
+        "source": "Variety"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "deadpool",
+    "traffic": 500,
+    "pubDate": "Sat, 19 Dec 2026 10:30:00 -0800",
+    "news": [
+      {
+        "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
+        "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
+        "source": "Rotten Tomatoes"
+      },
+      {
+        "title": "Avengers: Doomsday's Official CinemaScore Grade Is A Disappointment For Marvel",
+        "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/avengers-doomsdays-official-cinemascore-grade-162521798.html",
+        "source": "Yahoo"
+      },
+      {
+        "title": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
+        "url": "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock",
+        "source": "Morning Brew"
+      }
+    ]
+  }
+]
