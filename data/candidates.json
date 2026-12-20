@@ -1,1 +1,48 @@
-[]
+[
+  {
+    "geo": "IN",
+    "title": "who won",
+    "traffic": 200,
+    "pubDate": "Sun, 20 Dec 2026 10:40:00 -0800",
+    "news": [
+      {
+        "title": "Mumbai race results: Vortex takes the honours in Indian 1000 Guineas",
+        "url": "https://www.thehindu.com/sport/races/mumbai-race-results-vortex-takes-the-honours-in-indian-1000-guineas/article71838562.ece",
+        "source": "The Hindu"
+      },
+      {
+        "title": "Indian 1000 Guineas 2026 Opens Classic Season As 14 Fillies Chase Grade 1 Glory At Mumbais Mahalaxmi",
+        "url": "https://www.freepressjournal.in/sports/indian-1000-guineas-2026-opens-classic-season-as-14-fillies-chase-grade-1-glory-at-mumbais-mahalaxmi-racecourse",
+        "source": "Free Press Journal"
+      },
+      {
+        "title": "Mahogany, who won the Bangalore 1000 Guineas, maintains her form and may score an encore in the Indian 1000 Guineas",
+        "url": "https://www.thehindu.com/sport/races/mahogany-who-won-the-bangalore-1000-guineas-maintains-her-form-and-may-score-an-encore-in-the-indian-1000-guineas/article71835032.ece",
+        "source": "The Hindu"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "tom holland",
+    "traffic": 200,
+    "pubDate": "Sun, 20 Dec 2026 10:10:00 -0800",
+    "news": [
+      {
+        "title": "Marvel Fans Turn to Tom Holland To Save 'Secret Wars' Amid 'Doomsday' Backlash",
+        "url": "https://movieweb.com/secret-wars-tom-holland-doomsday-backlash/",
+        "source": "MovieWeb"
+      },
+      {
+        "title": "Avengers: Doomsday Officially Confirms What Happened To Tom Holland's Spider-Man",
+        "url": "https://www.slashfilm.com/2347774/avengers-doomsday-what-happened-tom-holland-spider-man/",
+        "source": "SlashFilm"
+      },
+      {
+        "title": "Is Spider-Man in Avengers: Doomsday? Marvel Superhero's Future in the MCU Just Got Interesting",
+        "url": "https://comicbook.com/movies/feature/is-spider-man-in-avengers-doomsday-marvel-superheros-future-in-the-mcu-just-got-interesting/",
+        "source": "ComicBook.com"
+      }
+    ]
+  }
+]
