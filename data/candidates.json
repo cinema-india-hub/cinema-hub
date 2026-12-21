@@ -1,47 +1,93 @@
 [
   {
     "geo": "US",
-    "title": "courtland sutton",
-    "traffic": 500,
-    "pubDate": "Sun, 20 Dec 2026 15:30:00 -0800",
+    "title": "peter gallagher",
+    "traffic": 5000,
+    "pubDate": "Sun, 20 Dec 2026 18:50:00 -0800",
     "news": [
       {
-        "title": "Broncos WR Courtland Sutton has been listed as a potential surprise cut/trade candidate this offseason",
-        "url": "https://www.milehighreport.com/denver-broncos-news/196164/broncos-courtland-sutton-cut-trade-rumor-news",
-        "source": "Mile High Report"
+        "title": "‘Gilded Age’ Season 4 finale introduces shocking celeb love interest for Aunt Agnes",
+        "url": "https://decider.com/2026/12/20/gilded-age-season-4-finale-introduces-peter-gallagher-as-james-willoughby/",
+        "source": "Decider"
       },
       {
-        "title": "Why releasing Courtland Sutton this offseason would make a lot of sense for Broncos",
-        "url": "https://sports.yahoo.com/nfl/articles/why-releasing-courtland-sutton-offseason-151508216.html",
-        "source": "Yahoo Sports"
+        "title": "Peter Gallagher Joins 'The Gilded Age' Season 5, Talks S4 Finale Cameo",
+        "url": "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/",
+        "source": "Deadline"
       },
       {
-        "title": "Broncos facing difficult decision on 2-time Pro Bowler after down season",
-        "url": "https://www.aol.com/articles/broncos-facing-difficult-decision-2-221024000.html",
-        "source": "AOL.com"
+        "title": "The Gilded Age Introduces Peter Gallagher as Agnes Love Interest",
+        "url": "https://peradaban.id/en/gilded-age-agnes-new-love-interest",
+        "source": "Peradaban.id"
       }
     ]
   },
   {
     "geo": "US",
-    "title": "jim caviezel thriller dropped theaters",
-    "traffic": 200,
-    "pubDate": "Sun, 20 Dec 2026 15:40:00 -0800",
+    "title": "gilded age season 5",
+    "traffic": 5000,
+    "pubDate": "Sun, 20 Dec 2026 18:50:00 -0800",
     "news": [
       {
-        "title": "Ghost Soldier Blu-ray",
-        "url": "https://www.blu-ray.com/news/?id=39480",
-        "source": "Blu-ray.com"
+        "title": "Exclusive | Why HBO’s hit series ‘The Gilded Age’ stars so many Broadway big shots",
+        "url": "https://pagesix.com/2026/12/19/entertainment/why-hbos-hit-series-the-gilded-age-stars-so-many-broadway-big-shots/",
+        "source": "Page Six"
       },
       {
-        "title": "Jim Caviezel’s Military Thriller Sets Digital Release Date After Being Removed From 2,500 Theaters",
-        "url": "https://collider.com/jim-caviezel-ghost-soldier-digital-release-date/",
-        "source": "Collider"
+        "title": "HBO Renewed ‘The Gilded Age’ for Season 5 Ahead of Season 4’s Finale—Here’s When Filming Starts",
+        "url": "https://www.elle.com/culture/movies-tv/a74710245/gilded-age-season-5-news-cast-details/",
+        "source": "ELLE"
       },
       {
-        "title": "Jim Caviezel’s New Action Thriller Officially Removed From More Than 2,000 Theaters",
-        "url": "https://www.yahoo.com/entertainment/movies/articles/jim-caviezel-action-thriller-officially-020012678.html",
-        "source": "Yahoo"
+        "title": "It’s Not Too Soon For HBO To Plan A Gilded Age Movie",
+        "url": "https://screenrant.com/gilded-age-movie-hbo-plan-now/",
+        "source": "ScreenRant"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "elsbeth - season 4",
+    "traffic": 1000,
+    "pubDate": "Sun, 20 Dec 2026 19:00:00 -0800",
+    "news": [
+      {
+        "title": "CBS Abandons Elsbeth's Winning Formula After Three Seasons",
+        "url": "https://thedirect.com/article/elsbeth-season-4-cbs-howcatchem-rule",
+        "source": "The Direct"
+      },
+      {
+        "title": "CBS Entertainment | Elsbeth | Holdout for a Hero",
+        "url": "https://www.paramountpressexpress.com/cbs-entertainment/shows/elsbeth/video/?watch=rn5qpvpz7f",
+        "source": "Paramount Press Express"
+      },
+      {
+        "title": "Elsbeth Breaks Its Murder Formula in Season 4 Episode 7",
+        "url": "https://cwibc.co.id/en/elsbeth-breaks-murder-formula",
+        "source": "cwibc.co.id"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "stephen curry",
+    "traffic": 200,
+    "pubDate": "Sun, 20 Dec 2026 19:30:00 -0800",
+    "news": [
+      {
+        "title": "Warriors' Nikola Jokic arrogance is going to waste another Stephen Curry season",
+        "url": "https://bluemanhoop.com/warriors-nikola-jokic-arrogance-is-going-waste-another-stephen-curry-season",
+        "source": "Blue Man Hoop"
+      },
+      {
+        "title": "‘Most Deluded Franchise,’ ‘Literally Have Not Landed a Single Role Player or Star in Over 4 Years’ — NBA Fans Mock Warriors’ Nikola Jokić Pipe Dream",
+        "url": "https://www.aol.com/articles/most-deluded-franchise-literally-not-015243000.html",
+        "source": "AOL.com"
+      },
+      {
+        "title": "NBA Rumor: Warriors Feel Nikola Jokic Would Come To Golden State",
+        "url": "https://www.bballrumors.com/2026/12/nba-rumor-warriors-feel-nikola-jokic.html",
+        "source": "NBA Trade Rumors"
       }
     ]
   }
