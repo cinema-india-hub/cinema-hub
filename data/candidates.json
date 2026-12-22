@@ -1,47 +1,24 @@
 [
   {
     "geo": "US",
-    "title": "spider-man: brand new day",
-    "traffic": 2000,
-    "pubDate": "Mon, 21 Dec 2026 14:00:00 -0800",
+    "title": "mr. irrelevant",
+    "traffic": 1000,
+    "pubDate": "Mon, 21 Dec 2026 20:10:00 -0800",
     "news": [
       {
-        "title": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Making the Movie ‘Horrendous’",
-        "url": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
+        "title": "The Actress Who Scored 100 With Women",
+        "url": "https://www.hollywoodreporter.com/movies/movie-features/isabel-may-interview-mr-irrelevant-1236777755/",
+        "source": "The Hollywood Reporter"
+      },
+      {
+        "title": "Story of Giants underdog John Tuggle hits the big screen in new film 'Mr. Irrelevant'",
+        "url": "https://www.cbssports.com/nfl/news/story-of-giants-underdog-john-tuggle-hits-the-big-screen-in-new-film-mr-irrelevant/",
+        "source": "CBS Sports"
+      },
+      {
+        "title": "'Mr. Irrelevant' Review: David Corenswet as a True-Life Super Man",
+        "url": "https://variety.com/2026/film/reviews/mr-irrelevant-review-david-corenswet-1236980734/",
         "source": "Variety"
-      },
-      {
-        "title": "Tom Holland says test screenings nearly led to 'horrendous' Spider-Man: Brand New Day cut",
-        "url": "https://www.polygon.com/spider-man-brand-new-day-test-screenings-tom-holland/",
-        "source": "Polygon.com"
-      },
-      {
-        "title": "Tom Holland wanted to hit undo on a “horrendous” Spider-Man: Brand New Day re-edit",
-        "url": "https://digg.com/entertainment/jtohtant",
-        "source": "Digg"
-      }
-    ]
-  },
-  {
-    "geo": "IN",
-    "title": "5",
-    "traffic": 200,
-    "pubDate": "Mon, 21 Dec 2026 14:00:00 -0800",
-    "news": [
-      {
-        "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
-        "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/",
-        "source": "Rotten Tomatoes"
-      },
-      {
-        "title": "Dunesday’s $445 million box office weekend was a gift that malls needed",
-        "url": "https://www.cnn.com/2026/12/21/business/dunesday-provides-a-boon-for-mall-retailers-during-the-holidays",
-        "source": "CNN"
-      },
-      {
-        "title": "'Dunesday' helps smash US box office record with $465m weekend",
-        "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
-        "source": "BBC"
       }
     ]
   }
