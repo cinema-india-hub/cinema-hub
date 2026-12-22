@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "geo": "IN",
+    "title": "jumanji open world",
+    "traffic": 200,
+    "pubDate": "Tue, 22 Dec 2026 11:40:00 -0800",
+    "news": [
+      {
+        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "source": "The Guardian"
+      },
+      {
+        "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
+        "url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
+        "source": "Variety"
+      },
+      {
+        "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series",
+        "url": "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/",
+        "source": "IndieWire"
+      }
+    ]
+  }
+]
