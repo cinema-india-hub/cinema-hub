@@ -1,47 +1,24 @@
 [
   {
-    "geo": "US",
-    "title": "backrooms movie",
+    "geo": "IN",
+    "title": "the further mis-adventures of cliff booth",
     "traffic": 500,
-    "pubDate": "Tue, 22 Dec 2026 16:20:00 -0800",
+    "pubDate": "Wed, 23 Dec 2026 00:40:00 -0800",
     "news": [
       {
-        "title": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
-        "url": "https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html",
-        "source": "The New York Times"
+        "title": "Brad Pitt’s New Quentin Tarantino Sequel Officially Arrives on Netflix in 24 Hours",
+        "url": "https://collider.com/brad-pitt-the-further-mis-adventures-of-cliff-booth-netflix-streaming-release-date-december-2026/",
+        "source": "Collider"
       },
       {
-        "title": "The Best Films of 2026, According to Vogue",
-        "url": "https://www.vogue.com/article/best-films-of-2026",
-        "source": "Vogue"
+        "title": "Brad Pitt’s ‘Cliff Booth’ Rotten Tomatoes Audience Score Tops Critics’ As Film Shifts To Netflix",
+        "url": "https://www.forbes.com/sites/timlammers/2026/12/23/brad-pitts-cliff-booth-rotten-tomatoes-audience-score-tops-critics-as-film-shifts-to-netflix/",
+        "source": "Forbes"
       },
       {
-        "title": "The Best Movie Moments of 2026",
-        "url": "https://gizmodo.com/the-best-movie-moments-of-2026-2000854281",
-        "source": "Gizmodo"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "home alone streaming",
-    "traffic": 200,
-    "pubDate": "Tue, 22 Dec 2026 16:30:00 -0800",
-    "news": [
-      {
-        "title": "Home Alone is the No. 1 holiday movie ever on Disney+, Disney says",
-        "url": "https://www.imdb.com/news/ni66164397/?ref_=ttnw_art_perm",
-        "source": "IMDb"
-      },
-      {
-        "title": "From 'Home Alone' to 'Die Hard': The Holiday Movies Fans Are Streaming on Disney+ and Hulu",
-        "url": "https://thewaltdisneycompany.com/news/holiday-movies-streaming/",
-        "source": "The Walt Disney Company"
-      },
-      {
-        "title": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is A $521 Million Retro-Futuristic Sci-Fi Epic)",
-        "url": "https://screenrant.com/best-disney-plus-movies-watch-weekend-december-19/",
-        "source": "ScreenRant"
+        "title": "Made in Hollywood",
+        "url": "https://www.netflix.com/tudum/features/cliff-booth-made-in-hollywood",
+        "source": "Netflix"
       }
     ]
   }
