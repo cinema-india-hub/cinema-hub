@@ -1,24 +1,47 @@
 [
   {
-    "geo": "IN",
-    "title": "jumanji open world",
-    "traffic": 200,
-    "pubDate": "Tue, 22 Dec 2026 11:40:00 -0800",
+    "geo": "US",
+    "title": "backrooms movie",
+    "traffic": 500,
+    "pubDate": "Tue, 22 Dec 2026 16:20:00 -0800",
     "news": [
       {
-        "title": "Jumanji: Open World review – final time around the block for Dwayne Johnson’s rumble in the jungle",
-        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
-        "source": "The Guardian"
+        "title": "The Most Notable Movies of 2026: ‘The Odyssey,’ ‘Backrooms’ and More",
+        "url": "https://www.nytimes.com/2026/12/21/movies/notable-movies-2026-spider-man-backrooms.html",
+        "source": "The New York Times"
       },
       {
-        "title": "Box Office: ‘Jumanji: Open World’ to Battle ‘Avengers: Doomsday’ and ‘Dune 3,’ Aims for $50 Million Christmas Debut",
-        "url": "https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/",
-        "source": "Variety"
+        "title": "The Best Films of 2026, According to Vogue",
+        "url": "https://www.vogue.com/article/best-films-of-2026",
+        "source": "Vogue"
       },
       {
-        "title": "‘Jumanji: Open World’ Review: It’s Game Over for This Creatively Uninspired Action-Comedy Series",
-        "url": "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/",
-        "source": "IndieWire"
+        "title": "The Best Movie Moments of 2026",
+        "url": "https://gizmodo.com/the-best-movie-moments-of-2026-2000854281",
+        "source": "Gizmodo"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "home alone streaming",
+    "traffic": 200,
+    "pubDate": "Tue, 22 Dec 2026 16:30:00 -0800",
+    "news": [
+      {
+        "title": "Home Alone is the No. 1 holiday movie ever on Disney+, Disney says",
+        "url": "https://www.imdb.com/news/ni66164397/?ref_=ttnw_art_perm",
+        "source": "IMDb"
+      },
+      {
+        "title": "From 'Home Alone' to 'Die Hard': The Holiday Movies Fans Are Streaming on Disney+ and Hulu",
+        "url": "https://thewaltdisneycompany.com/news/holiday-movies-streaming/",
+        "source": "The Walt Disney Company"
+      },
+      {
+        "title": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is A $521 Million Retro-Futuristic Sci-Fi Epic)",
+        "url": "https://screenrant.com/best-disney-plus-movies-watch-weekend-december-19/",
+        "source": "ScreenRant"
       }
     ]
   }
