@@ -1,1 +1,48 @@
-[]
+[
+  {
+    "geo": "IN",
+    "title": "king movie review in telugu",
+    "traffic": 500,
+    "pubDate": "Thu, 24 Dec 2026 01:00:00 -0800",
+    "news": [
+      {
+        "title": "King Movie Review Telugu: రివ్యూ: కింగ్‌.. షారుక్‌ఖాన్‌ యాక్షన్‌ థ్రిల్లర్‌ ఎలా ఉంది?",
+        "url": "https://www.eenadu.net/telugu-news/movies/shah-rukh-khan-king-movie-review-in-telugu/0203/126234011",
+        "source": "Eenadu"
+      },
+      {
+        "title": "King Movie | కింగ్ బాక్సాఫీస్ సునామీ: తొలి రోజు భారత్‌లో 20,000+ షోలు, 5,500 స్క్రీన్లలో గ్రాండ్ రిలీజ్",
+        "url": "https://www.ntnews.com/news/king-box-office-storm-20000-shows-across-5500-screens-on-day-1-in-india-2592248",
+        "source": "Namasthe Telangana"
+      },
+      {
+        "title": "కింగ్ సినిమా విడుదలకు ముందు షారుఖ్ ఖాన్ కార్ల కలెక్షన్: క్యాడిలాక్ ఎస్కలేడ్ నుంచి హ్యుందాయ్ ఐయోనిక్ 5 వరకు",
+        "url": "https://www.cardekho.com/te/news/general/shah-rukh-khans-car-collection-ahead-of-king-from-cadillac-escalade-to-hyundai-ioniq-5-37179.htm",
+        "source": "CarDekho"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "aryan khan",
+    "traffic": 200,
+    "pubDate": "Thu, 24 Dec 2026 01:00:00 -0800",
+    "news": [
+      {
+        "title": "Shah Rukh Khan's 'King' Sets Up Sequel, Aryan Khan's Cameo Revealed In Post-Credit Scene",
+        "url": "https://www.imdb.com/news/ni66166244/?ref_=nmnw_art_perm",
+        "source": "IMDb"
+      },
+      {
+        "title": "‘King’ post-credits scene sets the stage for a big-bang Bollywood acting debut",
+        "url": "https://www.telegraphindia.com/entertainment/king-post-credits-scene-sets-the-stage-for-a-big-bang-bollywood-acting-debut/cid/2195937",
+        "source": "Telegraph India"
+      },
+      {
+        "title": "King Ending Explained: Shah Rukh Khan-Suhana Khan Film Has A Surprise Cameo And A Hint To A Sequel",
+        "url": "https://www.idiva.com/entertainment/bollywood/king-ending-explained-shah-rukh-khan-suhana-khan-film-has-a-surprise-cameo-and-a-hint-to-a-sequel/18099373",
+        "source": "iDiva"
+      }
+    ]
+  }
+]
