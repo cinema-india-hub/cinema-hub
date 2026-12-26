@@ -1,47 +1,70 @@
 [
   {
-    "geo": "US",
-    "title": "glen powell",
-    "traffic": 1000,
-    "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+    "geo": "IN",
+    "title": "भूमि पेडनेकर",
+    "traffic": 200,
+    "pubDate": "Sat, 26 Dec 2026 00:50:00 -0800",
     "news": [
       {
-        "title": "Glen Powell Suits Up As New Captain America For Post-Avengers: Secret Wars MCU Reboot In New Marvel Art",
-        "url": "https://www.yahoo.com/entertainment/movies/articles/glen-powell-suits-captain-america-174001996.html",
-        "source": "Yahoo"
+        "title": "इमरान खान और जेनेलिया डिसूजा का रीयूनियन देख भावुक हुए फैंस, 'अधूरे हम अधूरे तुम' में दिखा जय-अदिति का जादू",
+        "url": "https://navbharatlive.com/entertainment/imran-khan-comeback-film-genelia-dsouza-cameo-jai-aditi-reunion-suj05",
+        "source": "Navbharat Live"
       },
       {
-        "title": "Hulu Officially Renews Chad Powers For Third And Final Season",
-        "url": "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/",
-        "source": "TVLine"
+        "title": "Adhure Hum Adhure Tum Review: रोमांटिक अंदाज में लौटे इमरान खान, कमजोर कहानी ने बिगाड़ा खेल, कैमियो भी रहा फीका",
+        "url": "https://www.aajtak.in/entertainment/film-review/story/adhure-hum-adhure-tum-movie-review-imran-khan-comeback-film-disappoints-bhumi-pednekar-gurfateh-pirzada-tmova-dskc-2730665-2026-12-25",
+        "source": "AajTak"
       },
       {
-        "title": "Disney+ renews Glen Powell’s comedy Chad Powers for a final season",
-        "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/361974-chad-powers-a-third-and-final-season-for-glen-powell-on-disney",
-        "source": "Sortir à Paris"
+        "title": "Netflix पर आते ही छाई 2 घंटे की नई फिल्म, रोमांटिक कॉमेडी ने टॉप 10 में बनाई जगह",
+        "url": "https://www.jagran.com/entertainment/web-series-review-imran-khan-and-bhumi-pednekar-starrer-adhure-hum-adhure-tum-trending-in-top-10-on-netflix-40481649.html",
+        "source": "Jagran"
       }
     ]
   },
   {
     "geo": "US",
-    "title": "jean smart",
-    "traffic": 1000,
-    "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+    "title": "the rookie",
+    "traffic": 200,
+    "pubDate": "Fri, 25 Dec 2026 23:30:00 -0800",
     "news": [
       {
-        "title": "Inside the real-life love stories behind ‘Designing Women’",
-        "url": "https://ew.com/inside-the-real-life-romances-of-designing-women-12339221",
-        "source": "Entertainment Weekly"
+        "title": "‘The Rookie’ Season 9 Officially Removes a Fan-Favorite Character From His Role",
+        "url": "https://www.imdb.com/news/ni66166807/",
+        "source": "IMDb"
       },
       {
-        "title": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
-        "url": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
-        "source": "Deadline"
+        "title": "Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement",
+        "url": "https://collider.com/the-rookie-season-9-dule-hill-tim-bradford-replacement/",
+        "source": "Collider"
       },
       {
-        "title": "I Can’t Stop Thinking About Diane Keaton After BTS Photos From The Family Stone Sequel Drop",
-        "url": "https://www.cinemablend.com/movies/thinking-about-diane-keaton-bts-photos-the-family-stone-sequel",
-        "source": "Cinemablend"
+        "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
+        "url": "https://www.yahoo.com/entertainment/tv/articles/rookie-officially-brings-back-fan-174714685.html",
+        "source": "Yahoo"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "seattle mariners",
+    "traffic": 200,
+    "pubDate": "Fri, 25 Dec 2026 23:20:00 -0800",
+    "news": [
+      {
+        "title": "Mariners and Nationals Agreed to a Trade After Cal Raleigh's All-Star Season",
+        "url": "https://athlonsports.com/mlb/seattle-mariners/cal-raleigh-mariners-harry-ford-trade-nationals-2025",
+        "source": "Athlon Sports"
+      },
+      {
+        "title": "Mariners Traded Harry Ford After Raleigh's 2025 Breakout",
+        "url": "https://peradaban.id/en/mariners-traded-harry-ford-raleigh",
+        "source": "Peradaban.id"
+      },
+      {
+        "title": "Mariners Trade Harry Ford After Raleigh Breakout Season",
+        "url": "https://www.limapagi.id/en/mariners-trade-harry-ford-raleigh",
+        "source": "Limapagi"
       }
     ]
   }
