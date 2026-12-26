@@ -1,24 +1,47 @@
 [
   {
-    "geo": "IN",
-    "title": "haiwaan movie",
-    "traffic": 2000,
-    "pubDate": "Fri, 25 Dec 2026 10:50:00 -0800",
+    "geo": "US",
+    "title": "glen powell",
+    "traffic": 1000,
+    "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
     "news": [
       {
-        "title": "Friday OTT releases (December 25, 2026): 4 new movies & shows on Netflix, JioHotstar & more",
-        "url": "https://www.gqindia.com/content/friday-ott-releases-december-25-2026-4-new-movies-and-shows-on-netflix-jiohotstar-and-more",
-        "source": "GQ India"
+        "title": "Glen Powell Suits Up As New Captain America For Post-Avengers: Secret Wars MCU Reboot In New Marvel Art",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/glen-powell-suits-captain-america-174001996.html",
+        "source": "Yahoo"
       },
       {
-        "title": "OTT Releases This Week: Harry Potter, Emily In Paris, Haiwaan, Vishakha",
-        "url": "https://www.rediff.com/movies/report/ott-releases-this-week-vishakha-harry-potter-emily-in-paris-haiwaan/20261225.htm",
-        "source": "Rediff.com"
+        "title": "Hulu Officially Renews Chad Powers For Third And Final Season",
+        "url": "https://www.tvline.com/2349121/chad-powers-renewed-final-season-3-ending-glen-powell/",
+        "source": "TVLine"
       },
       {
-        "title": "What to watch on OTT this week: The Further Mis-Adventures of Cliff Booth and Adhure Hum Adhure Tum",
-        "url": "https://indianexpress.com/article/entertainment/web-series/what-to-watch-on-ott-this-week-the-further-mis-adventures-of-cliff-booth-and-adhure-hum-adhure-tum-11018622/",
-        "source": "The Indian Express"
+        "title": "Disney+ renews Glen Powell’s comedy Chad Powers for a final season",
+        "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/361974-chad-powers-a-third-and-final-season-for-glen-powell-on-disney",
+        "source": "Sortir à Paris"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "jean smart",
+    "traffic": 1000,
+    "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+    "news": [
+      {
+        "title": "Inside the real-life love stories behind ‘Designing Women’",
+        "url": "https://ew.com/inside-the-real-life-romances-of-designing-women-12339221",
+        "source": "Entertainment Weekly"
+      },
+      {
+        "title": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
+        "url": "https://deadline.com/2026/12/the-family-stone-sequel-wraps-production-1237249187/",
+        "source": "Deadline"
+      },
+      {
+        "title": "I Can’t Stop Thinking About Diane Keaton After BTS Photos From The Family Stone Sequel Drop",
+        "url": "https://www.cinemablend.com/movies/thinking-about-diane-keaton-bts-photos-the-family-stone-sequel",
+        "source": "Cinemablend"
       }
     ]
   }
