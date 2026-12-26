@@ -1,70 +1,93 @@
 [
   {
+    "geo": "US",
+    "title": "virginia vs northwestern",
+    "traffic": 20000,
+    "pubDate": "Sat, 26 Dec 2026 08:00:00 -0800",
+    "news": [
+      {
+        "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Virginia-Northwestern",
+        "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-virginia-northwestern-024556733.html",
+        "source": "Yahoo Sports"
+      },
+      {
+        "title": "Northwestern vs. Virginia picks, odds, prediction, start time: 2026 Pinstripe Bowl betting preview for Dec. 26",
+        "url": "https://www.cbssports.com/betting/news/northwestern-vs-virginia-picks-odds-prediction-start-time-2026-pinstripe-bowl-betting-preview-dec-26/",
+        "source": "CBS Sports"
+      },
+      {
+        "title": "‘Cats Wrap Up 2026 Season at Pinstripe Bowl Against Virginia",
+        "url": "https://nusports.com/news/2026/12/25/cats-wrap-up-2026-season-at-pinstripe-bowl-against-virginia",
+        "source": "Northwestern Wildcats"
+      }
+    ]
+  },
+  {
     "geo": "IN",
-    "title": "भूमि पेडनेकर",
-    "traffic": 200,
-    "pubDate": "Sat, 26 Dec 2026 00:50:00 -0800",
+    "title": "salman khan",
+    "traffic": 2000,
+    "pubDate": "Sat, 26 Dec 2026 08:40:00 -0800",
     "news": [
       {
-        "title": "इमरान खान और जेनेलिया डिसूजा का रीयूनियन देख भावुक हुए फैंस, 'अधूरे हम अधूरे तुम' में दिखा जय-अदिति का जादू",
-        "url": "https://navbharatlive.com/entertainment/imran-khan-comeback-film-genelia-dsouza-cameo-jai-aditi-reunion-suj05",
-        "source": "Navbharat Live"
+        "title": "Salman Khan’s Monster to Clash with Akshay Kumar’s Samuk After Maatrubhumi Fail Against Eetha",
+        "url": "https://www.idiva.com/entertainment/bollywood/salman-khan-monster-to-clash-with-akshay-kumar-samuk-after-maatrubhumi-fail-against-eetha/18099402",
+        "source": "iDiva"
       },
       {
-        "title": "Adhure Hum Adhure Tum Review: रोमांटिक अंदाज में लौटे इमरान खान, कमजोर कहानी ने बिगाड़ा खेल, कैमियो भी रहा फीका",
-        "url": "https://www.aajtak.in/entertainment/film-review/story/adhure-hum-adhure-tum-movie-review-imran-khan-comeback-film-disappoints-bhumi-pednekar-gurfateh-pirzada-tmova-dskc-2730665-2026-12-25",
-        "source": "AajTak"
+        "title": "SVC63 Teaser: Vamshi Paidipally gives Salman Khan the much-needed break –",
+        "url": "https://www.movietalkies.com/news/svc63-teaser-vamshi-paidipally-gives-salman-khan-break-12951625",
+        "source": "MovieTalkies"
       },
       {
-        "title": "Netflix पर आते ही छाई 2 घंटे की नई फिल्म, रोमांटिक कॉमेडी ने टॉप 10 में बनाई जगह",
-        "url": "https://www.jagran.com/entertainment/web-series-review-imran-khan-and-bhumi-pednekar-starrer-adhure-hum-adhure-tum-trending-in-top-10-on-netflix-40481649.html",
-        "source": "Jagran"
+        "title": "Salman Khan’s Monster is 85% complete; actor has just 10 days of shoot left, film to wrap by January-end 2027",
+        "url": "https://www.bollywoodhungama.com/news/bollywood/salman-khans-monster-is-85-complete-actor-has-just-10-days-of-shoot-left-film-to-wrap-by-january-end-2027/",
+        "source": "Bollywood Hungama"
       }
     ]
   },
   {
-    "geo": "US",
-    "title": "the rookie",
-    "traffic": 200,
-    "pubDate": "Fri, 25 Dec 2026 23:30:00 -0800",
+    "geo": "IN",
+    "title": "gagan chinnappa",
+    "traffic": 500,
+    "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
     "news": [
       {
-        "title": "‘The Rookie’ Season 9 Officially Removes a Fan-Favorite Character From His Role",
-        "url": "https://www.imdb.com/news/ni66166807/",
-        "source": "IMDb"
+        "title": "Bigg Boss Kannada 13 Grand Finale: When and where to watch; Who are the top 5 finalists?",
+        "url": "https://timesofindia.indiatimes.com/tv/news/kannada/bigg-boss-kannada-13-grand-finale-when-and-where-to-watch-who-are-the-top-5-finalists/articleshow/137055953.cms",
+        "source": "The Times of India"
       },
       {
-        "title": "Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement",
-        "url": "https://collider.com/the-rookie-season-9-dule-hill-tim-bradford-replacement/",
-        "source": "Collider"
+        "title": "Bigg Boss Kannada Season 13 Contestant Kiran Shastri Makes His YouTube Debut After the Show",
+        "url": "https://newsable.asianetnews.com/entertainment/bigg-boss-kannada-season-13-contestant-kiran-shastri-makes-his-youtube-debut-after-the-show-articleshow-c8wfm66",
+        "source": "Asianet Newsable"
       },
       {
-        "title": "The Rookie Officially Brings Back Fan-Favorite Officer After 6 Years",
-        "url": "https://www.yahoo.com/entertainment/tv/articles/rookie-officially-brings-back-fan-174714685.html",
-        "source": "Yahoo"
+        "title": "Who will lift the Bigg Boss Kannada Season 13 trophy?",
+        "url": "https://udayavani.com/karnataka/who-will-lift-the-bigg-boss-kannada-season-13-trophy-503294?lang=en",
+        "source": "Udayavani"
       }
     ]
   },
   {
-    "geo": "US",
-    "title": "seattle mariners",
+    "geo": "IN",
+    "title": "naga chaitanya",
     "traffic": 200,
-    "pubDate": "Fri, 25 Dec 2026 23:20:00 -0800",
+    "pubDate": "Sat, 26 Dec 2026 08:10:00 -0800",
     "news": [
       {
-        "title": "Mariners and Nationals Agreed to a Trade After Cal Raleigh's All-Star Season",
-        "url": "https://athlonsports.com/mlb/seattle-mariners/cal-raleigh-mariners-harry-ford-trade-nationals-2025",
-        "source": "Athlon Sports"
+        "title": "Vrushakarma sets Zee5 record upon debut",
+        "url": "https://www.teluguone.com/tmdb/ott/vrushakarma-sets-zee5-record-upon-debut-en-240273c60.html",
+        "source": "TeluguOne"
       },
       {
-        "title": "Mariners Traded Harry Ford After Raleigh's 2025 Breakout",
-        "url": "https://peradaban.id/en/mariners-traded-harry-ford-raleigh",
-        "source": "Peradaban.id"
+        "title": "Vrushakarma OTT Release: Plot; When, Where To Watch Naga Chaitanya's Supernatural Thriller?",
+        "url": "https://www.ndtvprofit.com/entertainment/cinema-tollywood-movie-vrushakarma-ott-release-date-time-where-to-watch-naga-chaitanya-telugu-film-online-streaming-zee5-12498067",
+        "source": "NDTV Profit"
       },
       {
-        "title": "Mariners Trade Harry Ford After Raleigh Breakout Season",
-        "url": "https://www.limapagi.id/en/mariners-trade-harry-ford-raleigh",
-        "source": "Limapagi"
+        "title": "'Vrushakarma' box office collection day 20: Naga Chaitanya Akkineni starrer reaches Rs. 75.12 cr worldwid",
+        "url": "https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/vrushakarma-box-office-collection-day-20-naga-chaitanya-akkineni-starrer-reaches-rs-75-12-cr-worldwide-karthik-varma-dandu-directorial-holds-steady-in-week-3/articleshow/136999577.cms",
+        "source": "The Times of India"
       }
     ]
   }
