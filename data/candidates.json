@@ -1,24 +1,47 @@
 [
   {
     "geo": "US",
-    "title": "pluto tv",
-    "traffic": 200,
-    "pubDate": "Sun, 27 Dec 2026 00:40:00 -0800",
+    "title": "harry potter series voldemort actor",
+    "traffic": 500,
+    "pubDate": "Sun, 27 Dec 2026 08:50:00 -0800",
     "news": [
       {
-        "title": "I combined JustWatch TV, Tubi, and Pluto TV, and it let me cancel my Netflix subscription",
-        "url": "https://www.makeuseof.com/i-combined-justwatch-tv-tubi-and-pluto-tv-and-it-let-me-cancel-my-netflix-subscription/",
-        "source": "MakeUseOf"
+        "title": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+        "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+        "source": "Deadline"
       },
       {
-        "title": "I found a free streaming service with more live channels than Tubi or Roku",
-        "url": "https://www.pocket-lint.com/plex-free-live-tv-channels/",
-        "source": "Pocket-lint"
+        "title": "Voldemort’s Book-Changing Harry Potter Season 1 Introduction Explained By HBO Director",
+        "url": "https://screenrant.com/harry-potter-philosopher-stone-opening-book-change-voldemort-explained-mark-mylod/",
+        "source": "ScreenRant"
       },
       {
-        "title": "Free Streaming Apps Challenge Netflix for Movies and Sports",
-        "url": "https://cwibc.co.id/en/free-streaming-netflix-sports-comparison",
-        "source": "cwibc.co.id"
+        "title": "HBO's Harry Potter Voldemort Hand Actor Praises 'Dream Project' With BTS Photos",
+        "url": "https://www.cbr.com/hbo-harry-potter-voldemort-hand-actor-bts-photos/",
+        "source": "Comic Book Resources"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "suhana khan acting",
+    "traffic": 200,
+    "pubDate": "Sun, 27 Dec 2026 09:00:00 -0800",
+    "news": [
+      {
+        "title": "Shah Rukh Khan says 'dream even bigger' as he drops a BTS video of Suhana from 'King'",
+        "url": "https://www.ap7am.com/en/142335/shah-rukh-khan-says-dream-even-bigger-as-he-drops-a-bts-video-of-suhana-from-king",
+        "source": "AP7AM"
+      },
+      {
+        "title": "Shah Rukh Khan lauds daughter Suhana Khan's dedication as he shares BTS video of her intense training for King, asks her to 'dream even bigger' | Bollywood",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/shah-rukh-khan-lauds-daughter-suhana-khan-dedication-as-he-shares-bts-video-of-her-intense-training-for-king-asks-her-to-dream-even-bigger-101798369473103.html",
+        "source": "Hindustan Times"
+      },
+      {
+        "title": "Suhana Khan kicks past Archies criticism with ‘King’",
+        "url": "https://theprint.in/entertainment/suhana-khan-archies-criticism-king/3136204/",
+        "source": "ThePrint"
       }
     ]
   }
