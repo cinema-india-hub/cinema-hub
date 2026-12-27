@@ -1,93 +1,24 @@
 [
   {
     "geo": "US",
-    "title": "bengals schedule",
-    "traffic": 10000,
-    "pubDate": "Sat, 26 Dec 2026 12:30:00 -0800",
-    "news": [
-      {
-        "title": "Bengals-Colts Inactives: Seven Cincinnati Players Out for Week 16 Against Indianapolis",
-        "url": "https://www.bengals.com/news/bengals-colts-inactives-week-16-2026",
-        "source": "Cincinnati Bengals"
-      },
-      {
-        "title": "It’s Become Obvious How This Movie Will End for Kirk Cousins and the Vikings",
-        "url": "https://www.si.com/nfl/how-movie-ends-for-kirk-cousins-and-vikings",
-        "source": "Sports Illustrated"
-      },
-      {
-        "title": "Colts announce 5 inactive players for Week 16 v. Bengals",
-        "url": "https://www.colts.com/news/colts-announce-5-inactive-players-for-week-16-v-bengals",
-        "source": "Colts.com"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "jonathan taylor",
+    "title": "devin booker",
     "traffic": 500,
-    "pubDate": "Sat, 26 Dec 2026 12:40:00 -0800",
+    "pubDate": "Sat, 26 Dec 2026 18:40:00 -0800",
     "news": [
       {
-        "title": "Colts star Jonathan Taylor nearing large contract bonus as season winds down",
-        "url": "https://sports.yahoo.com/nfl/articles/colts-star-jonathan-taylor-nearing-172100579.html",
+        "title": "Suns’ Ott Reveals Keys To Devin Booker’s 34.7-Point Surge",
+        "url": "https://dallassportsjournal.com/jordan-ott-devin-booker-scoring-surge/",
+        "source": "Dallas Hoops Journal"
+      },
+      {
+        "title": "Mavericks vs Suns Preview and Injury Update: Western Conference Clash",
+        "url": "https://sports.yahoo.com/nba/articles/mavericks-vs-suns-preview-injury-000000916.html",
         "source": "Yahoo Sports"
       },
       {
-        "title": "List of Top NFL Player Contract Incentives for Week 16: Jonathan Taylor, More",
-        "url": "https://www.prizepicks.com/playbook-article/top-nfl-player-contract-incentives-week-16-list-milestones-bonuses",
-        "source": "PrizePicks"
-      },
-      {
-        "title": "Week 15 NFL Incentive Watch",
-        "url": "https://www.spotrac.com/news/_/id/3699/week-15-nfl-incentive-watch",
-        "source": "Spotrac"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "nascar race",
-    "traffic": 500,
-    "pubDate": "Sat, 26 Dec 2026 12:30:00 -0800",
-    "news": [
-      {
-        "title": "Myatt Snider returning to DGM Racing in 2027",
-        "url": "https://www.jayski.com/2026/12/26/myatt-snider-returning-to-dgm-racing-in-2027/",
-        "source": "Jayski"
-      },
-      {
-        "title": "Myatt Snider Returns to DGM Racing for 2027 O'Reilly Season",
-        "url": "https://www.si.com/onsi/racing-america/news/myatt-snider-returns-to-dgm-racing-for-2027-oreilly-season",
-        "source": "Sports Illustrated"
-      },
-      {
-        "title": "Former NASCAR Winner Gets Another Shot With DGM Racing in 2027",
-        "url": "https://heavy.com/sports/nascar/former-nascar-winner-gets-another-shot-with-dgm-racing-in-2027/",
-        "source": "Heavy.com"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "bret bielema",
-    "traffic": 500,
-    "pubDate": "Sat, 26 Dec 2026 12:30:00 -0800",
-    "news": [
-      {
-        "title": "Bowl storylines for Northwestern and Illinois: An OC debut, QB questions and Bret Bielema vs. Bill Belichick",
-        "url": "https://www.chicagotribune.com/2026/12/24/illinois-northwestern-bowl-games-storylines/",
-        "source": "Chicago Tribune"
-      },
-      {
-        "title": "Could Bret Bielema lead Illinois to a bowl season upset?",
-        "url": "https://sports.yahoo.com/video/could-bret-bielema-lead-illinois-to-a-bowl-season-upset-212243513.html",
-        "source": "Yahoo Sports"
-      },
-      {
-        "title": "Wildcat Insider: One-on-one interview with co-offensive coordinator Bob Bicknell",
-        "url": "https://wgnradio.com/northwestern/wildcat-insider/wildcat-insider-one-on-one-interview-with-bob-bicknell/",
-        "source": "WGN Radio 720"
+        "title": "3 things to watch when the Mavericks host the Phoenix Suns with dueling win streaks on the line",
+        "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64891/mavericks-vs-suns-preview-will-dallas-bench-depth-or-phoenixs-ball-movement-win-the-day",
+        "source": "Mavs Moneyball"
       }
     ]
   }
