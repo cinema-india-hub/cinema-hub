@@ -1,47 +1,24 @@
 [
   {
     "geo": "US",
-    "title": "traitors",
-    "traffic": 200,
-    "pubDate": "Sun, 27 Dec 2026 19:10:00 -0800",
+    "title": "singer",
+    "traffic": 20000,
+    "pubDate": "Mon, 28 Dec 2026 06:40:00 -0800",
     "news": [
       {
-        "title": "Claudia Winkleman's REAL role in choosing The Traitors' villains revealed as boss spills show secrets",
-        "url": "https://www.thesun.co.uk/tv/41521863/claudia-winkleman-traitors-villains-secrets-revealed/",
-        "source": "The Sun"
+        "title": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
+        "url": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+        "source": "Rolling Stone"
       },
       {
-        "title": "The Traitors releases new trailer ahead of New Year's Day return",
-        "url": "https://www.digitalspy.com/tv/reality-tv/a74795893/the-traitors-new-years-day/",
-        "source": "Digital Spy"
+        "title": "No, Frank Ocean Is Not Releasing an A24 Movie to Theaters on Christmas",
+        "url": "https://www.indiewire.com/news/general-news/frank-ocean-movie-not-surprise-dropping-a24-rumors-1235238475/",
+        "source": "IndieWire"
       },
       {
-        "title": "The Traitors season 5 teaser revealed as the BBC promises 3 companion shows",
-        "url": "https://www.radiotimes.com/tv/entertainment/reality-tv/the-traitors-season-5-teaser-companion-shows-newsupdate/",
-        "source": "Radio Times"
-      }
-    ]
-  },
-  {
-    "geo": "US",
-    "title": "michael buble",
-    "traffic": 200,
-    "pubDate": "Sun, 27 Dec 2026 18:50:00 -0800",
-    "news": [
-      {
-        "title": "Michael Bublé Celebrates Being Most Streamed Artist This Christmas with Childhood Photo",
-        "url": "https://www.yahoo.com/entertainment/music/articles/michael-bubl-celebrates-being-most-031230362.html",
-        "source": "Yahoo"
-      },
-      {
-        "title": "Michael Bublé Tops Global Christmas Streaming Charts",
-        "url": "https://www.limapagi.id/en/buble-global-christmas-streaming-record",
-        "source": "Limapagi"
-      },
-      {
-        "title": "Michael Bublé thanks fans for an amazing Christmas milestone",
-        "url": "https://dailyhive.com/canada/michael-buble-2026-christmas-milestone",
-        "source": "Daily Hive"
+        "title": "Frank Ocean Shares Cryptic 'Remember Me' Post Amid Christmas Album and Film Rumors: What We Know",
+        "url": "https://www.complex.com/music/a/markelibert/frank-ocean-remember-me-christmas-album-rumor",
+        "source": "Complex"
       }
     ]
   }
