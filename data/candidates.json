@@ -1,1 +1,48 @@
-[]
+[
+  {
+    "geo": "IN",
+    "title": "bts",
+    "traffic": 500,
+    "pubDate": "Thu, 31 Dec 2026 10:30:00 -0800",
+    "news": [
+      {
+        "title": "Makers of Salman Khan's Monster drop BTS clip of first glimpse to set the record straight on AI claims: ‘We never take our audience for granted’ | Bollywood",
+        "url": "https://www.hindustantimes.com/entertainment/bollywood/makers-of-salman-khan-monster-drop-bts-clip-of-first-glimpse-to-set-the-record-straight-on-ai-claims-we-never-take-our-audience-for-granted-101798730465023.html",
+        "source": "Hindustan Times"
+      },
+      {
+        "title": "The Making Of The Monster Glimpse | Salman Khan | Nayanthara | Vamshi Paidipally | Dil Raju",
+        "url": "https://www.bollywoodhungama.com/videos/making-of-movies/the-making-of-the-monster-glimpse-salman-khan-nayanthara-vamshi-paidipally-dil-raju/",
+        "source": "Bollywood Hungama"
+      },
+      {
+        "title": "Salman Khan Films drops BTS video of Monster teaser, actor performs action stunts involving live fire:...",
+        "url": "https://www.moneycontrol.com/entertainment/salman-khan-films-drops-bts-video-of-monster-teaser-actor-performs-action-stunts-involving-live-fire-watch-article-14114557.html",
+        "source": "Moneycontrol.com"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "grayson allen",
+    "traffic": 500,
+    "pubDate": "Thu, 31 Dec 2026 10:40:00 -0800",
+    "news": [
+      {
+        "title": "Conway Springs’ Grayson Allen – Athlete Spotlight",
+        "url": "https://www.newsbreak.com/news/5097486635257-conway-springs-grayson-allen-athlete-spotlight",
+        "source": "NewsBreak: Local News & Alerts"
+      },
+      {
+        "title": "NFL Week 16 Quick Outs: Seahawks QB Sam Darnold has rediscovered his form",
+        "url": "https://www.nytimes.com/athletic/7897042/2026/12/30/nfl-week-16-quick-outs-darnold-seahawks/",
+        "source": "The New York Times"
+      },
+      {
+        "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+        "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
+        "source": "ESPN"
+      }
+    ]
+  }
+]
