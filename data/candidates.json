@@ -1,70 +1,93 @@
 [
   {
     "geo": "US",
-    "title": "pedro pascal film flop",
+    "title": "darian mensah",
     "traffic": 2000,
-    "pubDate": "Wed, 30 Dec 2026 11:50:00 -0800",
+    "pubDate": "Wed, 30 Dec 2026 17:00:00 -0800",
     "news": [
       {
-        "title": "Pedro Pascal Claps Back at Haters Mocking His Recent Box Office Flop",
-        "url": "https://www.hollywoodreporter.com/movies/movie-news/pedro-pascal-behemoth-box-office-criticism-1236787514/",
-        "source": "The Hollywood Reporter"
+        "title": "Miami QB Darian Mensah, projected top-10 pick, weighing 5th season vs. NFL draft",
+        "url": "https://www.espn.com/college-football/story/_/id/50913354/miami-qb-darian-mensah-undecided-5th-season-vs-nfl-draft",
+        "source": "ESPN"
       },
       {
-        "title": "Pedro Pascal had a perfectly sassy retort to an Instagram troll",
-        "url": "https://ftw.usatoday.com/story/entertainment/pop-culture/2026/12/30/pedro-pascal-behemoth-instagram-troll/93421666007/",
-        "source": "USA Today"
+        "title": "Miami Hurricanes QB Darian Mensah says he might wait until 2028 to enter the draft",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/miami-hurricanes-qb-darian-mensah-says-he-might-wait-until-2028-to-enter-the-draft",
+        "source": "NBC Sports"
       },
       {
-        "title": "Pedro Pascal Flips the Script on Hater Who Called His Movie ‘BOMB’",
-        "url": "https://www.realitytea.com/2026/12/30/pedro-pascal-personal-attack-troll-movie-bomb/",
-        "source": "Reality Tea"
+        "title": "Stay another year at Miami or go to NFL? Darian Mensah has a decision to make",
+        "url": "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318747577.html",
+        "source": "Miami Herald"
       }
     ]
   },
   {
     "geo": "US",
-    "title": "epl table",
+    "title": "co state vs wisconsin",
     "traffic": 1000,
-    "pubDate": "Wed, 30 Dec 2026 12:00:00 -0800",
+    "pubDate": "Wed, 30 Dec 2026 17:10:00 -0800",
     "news": [
       {
-        "title": "Do the top team at Christmas usually win the Premier League?",
-        "url": "https://www.premierleague.com/en/news/4200102/do-teams-top-of-premier-league-table-at-christmas-win-title-race",
-        "source": "Premier League"
+        "title": "Why Colorado State fits into Wisconsin basketball's scheduling strategy",
+        "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/30/colorado-state-wisconsin-badgers-basketball-nonconference-schedule-buy-game/93419160007/",
+        "source": "Milwaukee Journal Sentinel"
       },
       {
-        "title": "The next six weeks could define Arsenal’s season",
-        "url": "https://www.justarsenal.com/the-next-six-weeks-could-define-arsenals-season/428471",
-        "source": "Just Arsenal News"
+        "title": "Wisconsin Badgers vs. Colorado State Rams Game Thread: Final non conference game of the season",
+        "url": "https://sports.yahoo.com/mens-college-basketball/articles/wisconsin-badgers-vs-colorado-state-010403594.html",
+        "source": "Yahoo Sports"
       },
       {
-        "title": "Capital gains beckon for Arsenal in Premier League's festive fixture pile-up",
-        "url": "https://www.reuters.com/sports/soccer/capital-gains-beckon-arsenal-premier-leagues-festive-fixture-pile-up-2026-12-24/",
-        "source": "Reuters"
+        "title": "Five Things to Know: Wisconsin to host Colorado State",
+        "url": "https://uwbadgers.com/news/2026/12/28/mens-basketball-five-things-to-know-wisconsin-to-host-colorado-state",
+        "source": "Wisconsin Badgers"
       }
     ]
   },
   {
-    "geo": "IN",
-    "title": "werewulf",
-    "traffic": 200,
-    "pubDate": "Wed, 30 Dec 2026 11:40:00 -0800",
+    "geo": "US",
+    "title": "idris elba",
+    "traffic": 1000,
+    "pubDate": "Wed, 30 Dec 2026 17:10:00 -0800",
     "news": [
       {
-        "title": "How Robert Eggers Mixes Horror With History in ‘Werwulf’",
-        "url": "https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html",
-        "source": "The New York Times"
+        "title": "Idris Elba’s (Very) R-Rated Sci-Fi Thriller Officially Hits Digital Next Week",
+        "url": "https://collider.com/above-the-below-digital-release-date/",
+        "source": "Collider"
       },
       {
-        "title": "When will ‘Werwulf’ be streaming? How to watch the ‘disturbing’ film that has viewers walking out",
-        "url": "https://www.yahoo.com/entertainment/movies/articles/werwulf-streaming-watch-disturbing-film-183000629.html",
-        "source": "Yahoo"
+        "title": "Idris Elba's New Sci-Fi Action Thriller Gets a Digital Streaming Date After Exiting 600+ Theaters",
+        "url": "https://movieweb.com/above-the-below-idris-elba-digital-streaming-release-date/",
+        "source": "MovieWeb"
       },
       {
-        "title": "The 25 best werewolf movies of all time, ranked",
-        "url": "https://ew.com/best-werewolf-movies-of-all-time-ranked-12424463",
-        "source": "Entertainment Weekly"
+        "title": "Idris Elba’s New Sci-Fi Thriller Officially Sets Digital Release Date After Leaving 800 Theaters",
+        "url": "https://www.imdb.com/news/ni66171019/?ref_=ttnw_art_perm",
+        "source": "IMDb"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "widows bay",
+    "traffic": 500,
+    "pubDate": "Wed, 30 Dec 2026 17:10:00 -0800",
+    "news": [
+      {
+        "title": "‘I Was Never the Ingénue’",
+        "url": "https://www.vulture.com/article/dale-dickey-widows-bay-interview.html",
+        "source": "Vulture"
+      },
+      {
+        "title": "The Best Horror Television Series of 2026, From ‘Carrie’ to ‘Widow’s Bay’",
+        "url": "https://bloody-disgusting.com/editorials/3978417/the-best-horror-television-series-of-2026-from-carrie-to-widows-bay/",
+        "source": "Bloody Disgusting"
+      },
+      {
+        "title": "'Ted Lasso' & 'Silo' Are Good, But Apple's Near-Perfect 10-Part Thriller Beats Them Both on Streaming",
+        "url": "https://movieweb.com/widows-bay-biggest-streaming-series-apple-tv-2026/",
+        "source": "MovieWeb"
       }
     ]
   }
