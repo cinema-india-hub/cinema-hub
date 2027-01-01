@@ -1,24 +1,47 @@
 [
   {
     "geo": "US",
-    "title": "gta 6 online release date",
-    "traffic": 200,
-    "pubDate": "Fri, 1 Jan 2027 01:10:00 -0800",
+    "title": "mcu r-rated film avengers doomsday",
+    "traffic": 500,
+    "pubDate": "Fri, 1 Jan 2027 10:40:00 -0800",
     "news": [
       {
-        "title": "GTA 6 PC Release Date and Specs Unannounced; Take-Two Filing Hints at Future Launch",
-        "url": "https://windowsforum.com/news/gta-6-pc-release-date-and-specs-unannounced-take-two-filing-hints-at-future-launch.459225/",
-        "source": "Windows Forum"
+        "title": "The MCU’s First and Only R-Rated Movie Is a Streaming Hit as ‘Avengers: Doomsday’ Dominates Theaters",
+        "url": "https://collider.com/deadpool-and-wolverine-streaming-success-disney-plus-december-2026/",
+        "source": "Collider"
       },
       {
-        "title": "Nexus Mods says GTA 6 PC release date is coming soon while promoting modathon",
-        "url": "https://www.notebookcheck.net/Nexus-Mods-says-GTA-6-PC-release-date-is-coming-soon-while-promoting-modathon.1489564.0.html",
-        "source": "Notebookcheck"
+        "title": "‘Ridiculous’: Avengers: Doomsday Criticism Goes Viral as News Anchor Calls Out Russo Brothers",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/ridiculous-avengers-doomsday-criticism-goes-214731824.html",
+        "source": "Yahoo"
       },
       {
-        "title": "Unofficial GTA 6 TEQUILA launcher delivers up to 45 FPS in 4K on RTX 5080 and transfers saves from VODKA",
-        "url": "https://en.gamegpu.com/news/igry/neofitsialnyj-launcher-gta-6-tequila-vydajot-do-45-fps-v-4k-na-rtx-5080-i-perenosit-sokhraneniya-iz-vodka",
-        "source": "GameGPU"
+        "title": "5 MCU Movies That Are Not for Kids",
+        "url": "https://www.cbr.com/mcu-movies-not-for-kids-list/",
+        "source": "Comic Book Resources"
+      }
+    ]
+  },
+  {
+    "geo": "IN",
+    "title": "project hail mary",
+    "traffic": 200,
+    "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
+    "news": [
+      {
+        "title": "‘Project Hail Mary’ Sequel Plans Get a Reality Check",
+        "url": "https://collider.com/project-hail-mary-2-sequel-update-drew-goddard-andy-weir/",
+        "source": "Collider"
+      },
+      {
+        "title": "Project Hail Mary 2 Gets New Status Update Amid Andy Weir’s Cautious Book Plans",
+        "url": "https://screenrant.com/project-hail-mary-2-status-update-andy-weir-book-plans/",
+        "source": "ScreenRant"
+      },
+      {
+        "title": "Project Hail Mary Sequel Theory: Grace and Rocky in New Worlds Next",
+        "url": "https://www.mcgoo.com.au/project-hail-mary-sequel-theory-grace-and-rocky-in-new-worlds-next/",
+        "source": "www.mcgoo.com.au"
       }
     ]
   }
