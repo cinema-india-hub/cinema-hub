@@ -1,24 +1,47 @@
 [
   {
-    "geo": "US",
-    "title": "united cup 2027",
-    "traffic": 10000,
-    "pubDate": "Sat, 2 Jan 2027 01:20:00 -0800",
+    "geo": "IN",
+    "title": "harry potter episode 3 release date",
+    "traffic": 200,
+    "pubDate": "Sat, 2 Jan 2027 09:20:00 -0800",
     "news": [
       {
-        "title": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak",
-        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak",
-        "source": "NBC Sports"
+        "title": "Harry Potter series reaches 46.8m global viewers, Skydance says",
+        "url": "https://www.bbc.com/news/articles/cqvggpd4z5dvo",
+        "source": "BBC"
       },
       {
-        "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
-        "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record",
-        "source": "ESPN"
+        "title": "HBO’s ‘Harry Potter’ Officially Reveals New Episode 3 Images Ahead of New Time Slot",
+        "url": "https://collider.com/harry-potter-episode-3-images-hbo/",
+        "source": "Collider"
       },
       {
-        "title": "Sean McVay takes blame for 'terrible' 4th-down call in loss to Seahawks as Rams near elimination",
-        "url": "https://www.nfl.com/news/sean-mcvay-shoulders-blame-fourth-down-stuff-loss-seahawks-rams-near-elimination",
-        "source": "NFL.com"
+        "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
+        "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
+        "source": "Variety"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "mcu slate after secret wars",
+    "traffic": 200,
+    "pubDate": "Sat, 2 Jan 2027 09:10:00 -0800",
+    "news": [
+      {
+        "title": "Marvel Officially Confirms Its Plans For MCU Output After Avengers: Secret Wars",
+        "url": "https://www.slashfilm.com/2359218/marvel-plans-mcu-output-avengers-secret-wars/",
+        "source": "SlashFilm"
+      },
+      {
+        "title": "Avengers: Secret Wars Needs to End the Original Avengers Era",
+        "url": "https://comicbook.com/movies/feature/avengers-secret-wars-needs-to-end-the-original-avengers-era/",
+        "source": "ComicBook.com"
+      },
+      {
+        "title": "Marvel Confirms What Will Happen To The Multiverse After Avengers: Secret Wars",
+        "url": "https://www.bgr.com/2357625/marvel-multiverse-avengers-secret-wars-fate-explained/",
+        "source": "BGR"
       }
     ]
   }
