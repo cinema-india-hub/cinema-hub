@@ -1,47 +1,93 @@
 [
   {
     "geo": "US",
-    "title": "mcu r-rated film avengers doomsday",
-    "traffic": 500,
-    "pubDate": "Fri, 1 Jan 2027 10:40:00 -0800",
+    "title": "the rookie season 9",
+    "traffic": 2000,
+    "pubDate": "Fri, 1 Jan 2027 17:10:00 -0800",
     "news": [
       {
-        "title": "The MCU’s First and Only R-Rated Movie Is a Streaming Hit as ‘Avengers: Doomsday’ Dominates Theaters",
-        "url": "https://collider.com/deadpool-and-wolverine-streaming-success-disney-plus-december-2026/",
-        "source": "Collider"
+        "title": "ABC Is Already Lining Up John Nolan's Replacement for The Rookie Season 9",
+        "url": "https://www.cbr.com/abc-the-rookie-setting-up-john-nolan-replacement/",
+        "source": "Comic Book Resources"
       },
       {
-        "title": "‘Ridiculous’: Avengers: Doomsday Criticism Goes Viral as News Anchor Calls Out Russo Brothers",
-        "url": "https://www.yahoo.com/entertainment/movies/articles/ridiculous-avengers-doomsday-criticism-goes-214731824.html",
+        "title": "'The Rookie's Nathan Fillion Confirms Major Guest Star's Return in Season 9",
+        "url": "https://www.yahoo.com/entertainment/tv/articles/rookies-nathan-fillion-confirms-major-124037625.html",
         "source": "Yahoo"
       },
       {
-        "title": "5 MCU Movies That Are Not for Kids",
-        "url": "https://www.cbr.com/mcu-movies-not-for-kids-list/",
-        "source": "Comic Book Resources"
+        "title": "'The Rookie' S9: Eric Winter On Tim & Lucy's Post-Proposal Nightmare",
+        "url": "https://deadline.com/2026/12/the-rookie-season-9-eric-winter-tim-lucy-interview-1237257957/",
+        "source": "Deadline"
       }
     ]
   },
   {
-    "geo": "IN",
-    "title": "project hail mary",
-    "traffic": 200,
-    "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
+    "geo": "US",
+    "title": "kat dennings",
+    "traffic": 1000,
+    "pubDate": "Fri, 1 Jan 2027 17:30:00 -0800",
     "news": [
       {
-        "title": "‘Project Hail Mary’ Sequel Plans Get a Reality Check",
-        "url": "https://collider.com/project-hail-mary-2-sequel-update-drew-goddard-andy-weir/",
-        "source": "Collider"
+        "title": "2 Broke Girls Stars Kat Dennings & Beth Behrs Pitch Dark Reboot",
+        "url": "https://bleedingcool.com/tv/2-broke-girls-stars-kat-dennings-beth-behrs-pitch-dark-reboot/",
+        "source": "Bleeding Cool News"
       },
       {
-        "title": "Project Hail Mary 2 Gets New Status Update Amid Andy Weir’s Cautious Book Plans",
-        "url": "https://screenrant.com/project-hail-mary-2-status-update-andy-weir-book-plans/",
+        "title": "Kat Dennings Says Film Studio Wanted Her ‘Enormous’ Arms Covered in Scenes",
+        "url": "https://people.com/kat-dennings-says-film-studio-wanted-her-enormous-arms-covered-in-scenes-12399923",
+        "source": "People.com"
+      },
+      {
+        "title": "Lead Actress Says She Was Told to Cover Her ‘Too Fat’ Arms for Role",
+        "url": "https://www.thedailybeast.com/kat-dennings-says-she-was-told-to-cover-her-too-fat-arms-for-a-role",
+        "source": "The Daily Beast"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "denzel washington movies",
+    "traffic": 1000,
+    "pubDate": "Fri, 1 Jan 2027 17:10:00 -0800",
+    "news": [
+      {
+        "title": "Denzel Washington’s Very R-Rated Thriller Remake Is Coming Back To Streaming Tomorrow",
+        "url": "https://screenrant.com/denzel-washington-the-taking-pelham-123-remake-netflix-streaming-release-date/",
         "source": "ScreenRant"
       },
       {
-        "title": "Project Hail Mary Sequel Theory: Grace and Rocky in New Worlds Next",
-        "url": "https://www.mcgoo.com.au/project-hail-mary-sequel-theory-grace-and-rocky-in-new-worlds-next/",
-        "source": "www.mcgoo.com.au"
+        "title": "The Taking of Pelham 123 Returns to Netflix January 1",
+        "url": "https://beritajejaring.co.id/en/taking-pelham-123-netflix-return",
+        "source": "BeritaJejaring.co.id"
+      },
+      {
+        "title": "The Taking of Pelham 123 Joins Netflix’s U.S. Lineup on January 1, 2027",
+        "url": "https://gadget.qoo10.co.id/en/news/the-taking-of-pelham-123-netflix-january-2027/",
+        "source": "gadget.qoo10.co.id"
+      }
+    ]
+  },
+  {
+    "geo": "US",
+    "title": "digger streaming",
+    "traffic": 200,
+    "pubDate": "Fri, 1 Jan 2027 17:10:00 -0800",
+    "news": [
+      {
+        "title": "Here’s how ‘Digger’ can rebound at the Oscars",
+        "url": "https://www.imdb.com/news/ni66173006/?ref_=tt_nwr_1",
+        "source": "IMDb"
+      },
+      {
+        "title": "Tom Cruise’s Biggest Sci-Fi Bomb Officially Begins a New Era on Streaming",
+        "url": "https://collider.com/tom-cruise-digger-streaming-success-apple-tv-january-2027/",
+        "source": "Collider"
+      },
+      {
+        "title": "I Understand Why Digger Divides Critics, But Here's Why You Need To Watch It",
+        "url": "https://www.cinemablend.com/movies/understand-why-digger-divides-critics-heres-you-need-to-watch-it-tom-cruise",
+        "source": "Cinemablend"
       }
     ]
   }
